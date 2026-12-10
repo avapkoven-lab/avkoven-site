@@ -2,575 +2,1058 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<title>Ключи Гекаты: курс для эзотериков от школы AVKoven, Анна Викторовна Криворот</title>
-<meta name="description" content="Ключи Гекаты: курс школы эзотерики и магии AVKoven для тех, кто гадает на рунах и Таро, работает со Стихиями и ведёт консультации, о том, как превратить знания в доход без стыда, вины и страха. Автор: Анна Викторовна Криворот. Старт 13 декабря, обучение в Telegram.">
-<meta name="keywords" content="Анна Викторовна Криворот, AVKoven, школа магии, школа эзотерики, школа эзотерики онлайн, школа магии онлайн, школа ведьм, обучение магии, обучение эзотерике, курс для эзотериков, Ключи Гекаты, Геката, обучение рунам, школа рун, руны Старшего Футарка, гадание на рунах, обучение Таро, школа Таро, гадание на Таро, магия Стихий, Стихии, обучение гаданию, консультации эзотерика, как стать эзотериком, профессия эзотерик, как зарабатывать на эзотерике, как зарабатывать на гадании, как продавать консультации, продвижение эзотерика в соцсетях, монетизация знаний эзотерика, эзотерика, магия, руны, Таро, гадание">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Код Стихий: курс школы AVKoven, Анна Викторовна Криворот</title>
+<meta name="description" content="Код Стихий: 12 недель, за которые вы узнаете свою парную Стихию, поймёте, как устроены ваши деньги, здоровье и отношения, и получите готовый продукт для консультаций. Старт 14 декабря.">
+<meta name="keywords" content="Анна Викторовна Криворот, AVKoven, Код Стихий, парная Стихия, Земля, Огонь, Вода, Воздух">
 <meta name="author" content="Анна Викторовна Криворот">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ключи Гекаты: курс для эзотериков от школы AVKoven">
-<meta property="og:description" content="Как превратить знания эзотерика в доход, который вас устраивает. Школа магии и эзотерики AVKoven, автор Анна Викторовна Криворот.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"Ключи Гекаты","description":"Курс для практикующих эзотериков о том, как превратить знания в доход: проработка стыда, вины и страха, поиск своей площадки, Стихии и позиционирования, продажи и автоматизация.","inLanguage":"ru","keywords":"школа эзотерики, школа магии, руны, Таро, Стихии, гадание, консультации эзотерика, как зарабатывать на эзотерике, Геката","about":["эзотерика","магия","руны","Таро","магия Стихий","гадание","консультации"],"provider":{"@type":"Organization","name":"AVKoven","description":"Школа магии и эзотерики: руны, Таро, магия Стихий, гадание"},"author":{"@type":"Person","name":"Анна Викторовна Криворот"}}</script>
+<meta property="og:title" content="Код Стихий: курс школы AVKoven">
+<meta property="og:description" content="Узнайте свою парную Стихию: код ваших денег, здоровья и отношений. 12 недель, старт 14 декабря.">
+<meta name="theme-color" content="#f6f1e7">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Код Стихий", "description": "Курс школы AVKoven: 12 недель, за которые вы узнаете свою парную Стихию, пройдёте медитации и очищение и получите готовый продукт для консультаций.", "inLanguage": "ru", "keywords": "Код Стихий, парная Стихия, Земля, Огонь, Вода, Воздух", "provider": {"@type": "Organization", "name": "AVKoven", "description": "Школа AVKoven: курсы по Стихиям"}, "author": {"@type": "Person", "name": "Анна Викторовна Криворот"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#0E0B10}
+:root{
+  --milk:#f6f1e7;--milk2:#efe8da;--ink:#232120;--soft:#5d5953;--line:#ddd4c3;
+  --earth:#1d1a18;--fire:#b3261e;--water:#5ba6d4;--air:#9b9fa4;--gold:#a8782a;--gold2:#c9953a;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.sec{padding:clamp(56px,9vw,112px) clamp(20px,5vw,64px)}
-.in{max-width:1120px;margin:0 auto}
-.eyebrow{font-family:'Manrope',sans-serif;font-size:clamp(17px,1.9vw,21px);font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#E8C77E;margin:0 0 22px}
-.eyebrow2{font-family:'Manrope',sans-serif;font-size:clamp(26px,3.2vw,38px);font-weight:600;letter-spacing:.02em;color:#F0D9A0;margin:0 0 22px}
-.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,5vw,58px);line-height:1.08;margin:0 0 28px;color:#F3ECE0}
-.p{font-family:'Manrope',sans-serif;font-size:18px;line-height:1.7;color:#D8CFD9;margin:0 0 18px;max-width:760px}
-.card{background:#17121A;border:1px solid #2E2433;border-radius:16px;padding:28px;font-family:'Manrope',sans-serif;font-size:17px;line-height:1.6;color:#E4DCE6}
-.row{display:flex;flex-wrap:wrap;gap:20px}
-.row>.card{flex:1 1 240px}
-.old{font-size:30px;font-weight:500;color:#FF6B6B;text-decoration:line-through;margin-right:16px}
-.col{display:flex;flex-direction:column;gap:20px}
-.lnk{color:#E8C77E;text-decoration:underline}
-.manifest{background:linear-gradient(rgba(14,11,16,.82),rgba(14,11,16,.82)),url(/images/door.jpg) center/cover no-repeat}
-.btn{display:inline-block;box-sizing:border-box;min-height:52px;padding:16px 34px;border-radius:999px;background:#C9A55C;color:#0E0B10;font-family:'Manrope',sans-serif;font-weight:600;font-size:17px;text-decoration:none}
-.btn:hover{background:#DDBB72}
-.btn2{display:inline-block;box-sizing:border-box;min-height:52px;padding:15px 32px;border-radius:999px;border:1px solid #C9A55C;color:#E9CF98;font-family:'Manrope',sans-serif;font-weight:600;font-size:17px;text-decoration:none}
-.btn2:hover{background:#2A2030}
-.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;max-width:820px}
-.list li{font-family:'Manrope',sans-serif;font-size:19px;line-height:1.55;color:#E4DCE6;padding:18px 22px;background:#17121A;border:1px solid #2E2433;border-radius:14px}
-.ba{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:16px}
-.ba>div{flex:1 1 320px;box-sizing:border-box;border-radius:16px;padding:24px 28px;font-family:'Manrope',sans-serif;font-size:18px;line-height:1.55}
-.before{background:#17121A;border:1px solid #2E2433;color:#B9AEBC}
-.after{background:#241A2C;border:1px solid #5B4A2A;color:#F3ECE0}
-.tag{display:block;font-size:clamp(16px,1.6vw,19px);font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;color:#E8C77E}
-.month{background:#17121A;border:1px solid #2E2433;border-radius:20px;padding:clamp(24px,4vw,48px);margin-bottom:28px}
-.mh{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.1;color:#F3ECE0;margin:0 0 8px}
-.lesson{display:flex;gap:20px;padding:22px 0;border-top:1px solid #2E2433}
-.num{font-family:'Cormorant Garamond',serif;font-size:48px;line-height:1;color:#E8C77E;min-width:40px}
-.lt{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:26px;line-height:1.15;color:#F3ECE0;margin:0 0 8px}
-.lp{font-family:'Manrope',sans-serif;font-size:17px;line-height:1.65;color:#D8CFD9;margin:0}
-.res{margin:22px 0 0;padding-top:22px;border-top:1px solid #5B4A2A;font-family:'Manrope',sans-serif;font-size:18px;line-height:1.6;color:#F3ECE0}
-.res span{color:#E8C77E;font-weight:600;font-size:21px}
-.q{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:25px;line-height:1.2;color:#F3ECE0;margin:0 0 10px}
-.a{font-family:'Manrope',sans-serif;font-size:17px;line-height:1.65;color:#D8CFD9;margin:0}
-.price{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:48px;color:#F6D04D;margin:12px 0 18px}
-.hero-h{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,11vw,132px);line-height:.98;margin:0 0 28px;color:#F3ECE0}
-.lr{position:absolute;opacity:0;pointer-events:none;width:0;height:0}#root:has(#l-ua:checked) .ru{display:none !important}#root:has(#l-ru:checked) .ua{display:none !important}.sw{cursor:pointer;color:#B9AEBC;text-decoration:none;padding:4px 14px;border-radius:999px;border:1px solid #2E2433;font-weight:600;user-select:none}#root:has(#l-ua:checked) .sw-ua,#root:has(#l-ru:checked) .sw-ru{background:#C9A55C;color:#0E0B10;border-color:#C9A55C}
-.hero{position:relative;overflow:hidden}.hero .in{position:relative;z-index:1}.smk{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}.smk i{position:absolute;display:block;animation:smk-sway var(--sd) ease-in-out infinite alternate;animation-delay:var(--dl);will-change:transform}.smk b{display:block;width:100%;height:100%;border-radius:50%;background:radial-gradient(ellipse at 50% 55%,var(--c) 0%,rgba(0,0,0,0) 68%);filter:blur(34px);opacity:0;animation:smk-rise var(--rd) linear infinite;animation-delay:var(--dl);will-change:transform,opacity}@keyframes smk-sway{0%{transform:translateX(-6vw) rotate(-9deg)}100%{transform:translateX(7vw) rotate(11deg)}}@keyframes smk-rise{0%{transform:translateY(0) scale(.55);opacity:0}12%{opacity:.95}55%{opacity:.6}100%{transform:translateY(calc(-1 * var(--r))) scale(1.75);opacity:0}}@media (max-width:700px){.smk i:nth-child(n+7){display:none}}@media (prefers-reduced-motion:reduce){.smk i,.smk b{animation:none}.smk b{opacity:.3}}.smk i:nth-child(1){left:6%;bottom:-6%;width:46vw;max-width:560px;height:30vw;max-height:380px;--sd:17s;--rd:23s;--dl:-3s;--r:85vh;--c:rgba(205,190,225,.20)}.smk i:nth-child(2){left:22%;bottom:10%;width:38vw;max-width:560px;height:26vw;max-height:380px;--sd:21s;--rd:29s;--dl:-14s;--r:70vh;--c:rgba(233,207,152,.15)}.smk i:nth-child(3){left:38%;bottom:-10%;width:52vw;max-width:560px;height:34vw;max-height:380px;--sd:19s;--rd:26s;--dl:-8s;--r:95vh;--c:rgba(160,140,190,.24)}.smk i:nth-child(4){left:54%;bottom:18%;width:42vw;max-width:560px;height:28vw;max-height:380px;--sd:23s;--rd:31s;--dl:-19s;--r:75vh;--c:rgba(205,190,225,.20)}.smk i:nth-child(5){left:68%;bottom:-4%;width:50vw;max-width:560px;height:32vw;max-height:380px;--sd:16s;--rd:24s;--dl:-11s;--r:90vh;--c:rgba(233,207,152,.15)}.smk i:nth-child(6){left:82%;bottom:12%;width:40vw;max-width:560px;height:26vw;max-height:380px;--sd:20s;--rd:28s;--dl:-5s;--r:72vh;--c:rgba(160,140,190,.24)}.smk i:nth-child(7){left:14%;bottom:32%;width:34vw;max-width:560px;height:22vw;max-height:380px;--sd:18s;--rd:27s;--dl:-22s;--r:60vh;--c:rgba(233,207,152,.15)}.smk i:nth-child(8){left:46%;bottom:28%;width:44vw;max-width:560px;height:30vw;max-height:380px;--sd:22s;--rd:30s;--dl:-16s;--r:66vh;--c:rgba(205,190,225,.20)}.smk i:nth-child(9){left:76%;bottom:40%;width:36vw;max-width:560px;height:24vw;max-height:380px;--sd:15s;--rd:25s;--dl:-9s;--r:58vh;--c:rgba(160,140,190,.24)}.smk i:nth-child(10){left:92%;bottom:4%;width:48vw;max-width:560px;height:32vw;max-height:380px;--sd:24s;--rd:33s;--dl:-26s;--r:88vh;--c:rgba(205,190,225,.20)}
+img{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.narrow{max-width:720px}
+section,.anchor{scroll-margin-top:72px}
 
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;box-sizing:border-box;min-height:62px;padding:18px 44px;border-radius:999px;background:linear-gradient(135deg,#FBE6A2 0%,#E8C77E 38%,#C9A55C 100%);color:#1A1208;font-family:'Manrope',sans-serif;font-weight:700;font-size:19px;letter-spacing:.01em;text-decoration:none;box-shadow:0 0 0 1px rgba(251,230,162,.35),0 10px 30px rgba(201,165,92,.35),0 0 38px rgba(232,199,126,.22);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;animation:cta-glow 3.2s ease-in-out infinite}
-.cta::after{content:"\2192";font-size:22px;line-height:1;transition:transform .18s ease}
-.cta:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 0 0 1px rgba(251,230,162,.55),0 14px 38px rgba(201,165,92,.5),0 0 52px rgba(232,199,126,.38)}
-.cta:hover::after{transform:translateX(4px)}
-.cta:active{transform:translateY(0)}
-.cta:focus-visible,.supbtn:focus-visible{outline:3px solid #FBE6A2;outline-offset:3px}
-@keyframes cta-glow{0%,100%{box-shadow:0 0 0 1px rgba(251,230,162,.35),0 10px 30px rgba(201,165,92,.35),0 0 38px rgba(232,199,126,.2)}50%{box-shadow:0 0 0 1px rgba(251,230,162,.5),0 12px 36px rgba(201,165,92,.5),0 0 54px rgba(232,199,126,.36)}}
-@media (max-width:560px){.cta{display:flex;width:100%;padding:18px 24px}}
-@media (prefers-reduced-motion:reduce){.cta{animation:none}}
-.supbtn{display:inline-flex;align-items:center;box-sizing:border-box;min-height:48px;padding:12px 28px;border-radius:999px;border:1.5px solid #C9A55C;color:#F0D9A0;font-family:'Manrope',sans-serif;font-weight:600;font-size:16px;text-decoration:none;transition:background .18s}
-.supbtn:hover{background:#2A2030}
-.topbar{display:grid !important;grid-template-columns:1fr auto 1fr;justify-content:normal !important}.topbar>:first-child{justify-self:start}.topbar>:last-child{justify-self:end}.mnu{position:relative;font-family:'Manrope',sans-serif;font-size:22px}.mnu summary{list-style:none;cursor:pointer;color:#F0D9A0;border:1px solid #C9A55C;border-radius:999px;padding:12px 33px;font-weight:600;letter-spacing:.04em}.mnu summary::-webkit-details-marker{display:none}.mnu[open] summary,.mnu summary:hover{background:#2A2030}.mnu nav{position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 10px);z-index:200;min-width:260px;display:flex;flex-direction:column;background:#17121A;border:1px solid #5B4A2A;border-radius:14px;padding:8px;box-shadow:0 14px 38px rgba(0,0,0,.6)}.mnu nav a{font-size:18px;padding:13px 18px;color:#E4DCE6;text-decoration:none;border-radius:8px;white-space:nowrap}.mnu nav a:hover{background:#2A2030;color:#F6D04D}html{scroll-behavior:smooth;scroll-padding-top:56px}
+/* язык: как на прежнем сайте, через радио-кнопки */
+.lr{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+#root:has(#l-ua:checked) .ru{display:none !important}
+#root:has(#l-ru:checked) .ua{display:none !important}
+.sw{cursor:pointer;color:var(--soft);padding:4px 14px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:14px;user-select:none;transition:.2s}
+.sw:hover{border-color:var(--gold)}
+#root:has(#l-ua:checked) .sw-ua,#root:has(#l-ru:checked) .sw-ru{background:var(--gold);color:#fff;border-color:var(--gold)}
+
+/* полоса прогресса */
+#prog{position:fixed;top:0;left:0;height:4px;width:0;z-index:200;background:linear-gradient(90deg,var(--earth) 0 25%,var(--fire) 25% 50%,var(--water) 50% 75%,var(--air) 75% 100%)}
+
+/* верхняя панель */
+.topbar{position:sticky;top:0;z-index:100;background:rgba(246,241,231,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:62px;gap:12px}
+.logo{font-family:var(--serif);font-size:26px;font-weight:700;letter-spacing:.05em;text-decoration:none;justify-self:start}
+.langs{display:flex;gap:8px;align-items:center;justify-self:end}
+.langs i{color:var(--line);font-style:normal}
+.mnu{position:relative;font-size:16px}
+.mnu summary{list-style:none;cursor:pointer;padding:9px 22px;border:1.5px solid var(--ink);border-radius:999px;font-weight:600;font-size:15px;display:flex;gap:10px;align-items:center;transition:.2s;user-select:none}
+.mnu summary::-webkit-details-marker{display:none}
+.mnu summary::before{content:"";width:16px;height:10px;background:linear-gradient(var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 6px,transparent 6px 8px,var(--ink) 8px 10px)}
+.mnu summary:hover,.mnu[open] summary{background:var(--ink);color:var(--milk)}
+.mnu summary:hover::before,.mnu[open] summary::before{background:linear-gradient(var(--milk) 0 2px,transparent 2px 4px,var(--milk) 4px 6px,transparent 6px 8px,var(--milk) 8px 10px)}
+.mnu nav{position:absolute;left:50%;transform:translateX(-50%);top:54px;min-width:250px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 24px 60px rgba(35,33,32,.18);display:flex;flex-direction:column}
+.mnu nav a{padding:11px 16px;border-radius:12px;text-decoration:none;font-size:16px;display:flex;align-items:center;gap:12px;transition:.15s}
+.mnu nav a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,var(--gold))}
+.mnu nav a:nth-child(4n+1){--c:var(--earth)}
+.mnu nav a:nth-child(4n+2){--c:var(--fire)}
+.mnu nav a:nth-child(4n+3){--c:var(--water)}
+.mnu nav a:nth-child(4n){--c:var(--air)}
+.mnu nav a:hover{background:var(--milk)}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 32px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--ink);transition:.22s;cursor:pointer;font-family:var(--sans);background:transparent;color:var(--ink)}
+.btn.gold{background:linear-gradient(135deg,#d9a84a,#a8782a);border-color:var(--gold);color:#fff;box-shadow:0 10px 28px rgba(168,120,42,.32)}
+.btn.gold::after{content:"\2192";transition:transform .2s}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(168,120,42,.45)}
+.btn.gold:hover::after{transform:translateX(4px)}
+.btn.ghost:hover{background:var(--ink);color:var(--milk)}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.lnk{color:var(--gold);text-decoration:underline;cursor:pointer;background:none;border:0;font:inherit}
+
+section{padding:88px 0}
+section.alt{background:var(--milk2)}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:14px;font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12}
+h1{font-size:clamp(50px,9vw,104px)}
+h2{font-size:clamp(34px,5vw,54px);margin-bottom:26px}
+h3{font-size:26px;margin-bottom:10px}
+p{margin-bottom:18px}
+.lead{font-size:20px;color:var(--soft)}
+.small{font-size:14px;color:var(--soft)}
+
+/* появление при прокрутке */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+
+ul.dots{list-style:none}
+ul.dots li{padding:15px 0 15px 36px;border-bottom:1px solid var(--line);position:relative;transition:.2s}
+ul.dots li::before{content:"";position:absolute;left:4px;top:26px;width:11px;height:11px;border-radius:50%;background:var(--gold)}
+ul.dots li:nth-child(4n+1)::before{background:var(--earth)}
+ul.dots li:nth-child(4n+2)::before{background:var(--fire)}
+ul.dots li:nth-child(4n+3)::before{background:var(--water)}
+ul.dots li:nth-child(4n)::before{background:var(--air)}
+ul.dots li:hover{padding-left:44px}
+
+/* картинки */
+.ph{position:relative;width:100%;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:var(--milk2);border:1.5px dashed var(--c,#c9bfa9);display:flex;align-items:center;justify-content:center;text-align:center;padding:26px}
+.ph span{font-size:14px;color:var(--soft);max-width:340px;line-height:1.55}
+.ph b{display:block;font-family:var(--serif);font-size:22px;color:var(--c,var(--ink));margin-bottom:8px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;transition:transform .8s}
+.ph:hover img{transform:scale(1.04)}
+.ph.has-img{border:0}
+.ph.has-img span{display:none}
+
+/* первый экран */
+.hero{padding:70px 0 96px;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero .school{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);font-weight:600}
+.hero .course{color:var(--gold);font-family:var(--serif);font-size:32px;font-weight:600;margin:22px 0 2px}
+.hero p.lead{margin-top:26px}
+.facts{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:28px;font-size:15px;color:var(--soft)}
+.facts div{display:flex;align-items:center;gap:9px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dot.e{background:var(--earth)}.dot.f{background:var(--fire)}.dot.w{background:var(--water)}.dot.a{background:var(--air)}
+.hero .ph{aspect-ratio:3/4}
+.smoke{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.smoke i{position:absolute;bottom:-120px;width:240px;height:240px;border-radius:50%;filter:blur(46px);opacity:.0;animation:rise var(--d,18s) ease-in infinite;animation-delay:var(--l,0s);background:var(--k,#9b9fa4)}
+.smoke i:nth-child(1){left:6%;--k:#9b9fa4;--d:19s}
+.smoke i:nth-child(2){left:32%;--k:#5ba6d4;--d:23s;--l:3s}
+.smoke i:nth-child(3){left:58%;--k:#b3261e;--d:21s;--l:6s}
+.smoke i:nth-child(4){left:82%;--k:#1d1a18;--d:25s;--l:2s}
+@keyframes rise{0%{transform:translateY(0) scale(.8);opacity:0}20%{opacity:.16}100%{transform:translateY(-760px) scale(1.5);opacity:0}}
+.hero .grid{position:relative;z-index:1}
+
+.fourbar{display:flex;height:8px}
+.fourbar i{flex:1}
+.fourbar i:nth-child(1){background:var(--earth)}
+.fourbar i:nth-child(2){background:var(--fire)}
+.fourbar i:nth-child(3){background:var(--water)}
+.fourbar i:nth-child(4){background:var(--air)}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(35,33,32,.1)}
+.card p{margin:0;font-size:16px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:18px}
+.cards.top .card{border-top:5px solid var(--gold)}
+.cards.top .card:nth-child(4n+1){border-top-color:var(--earth)}
+.cards.top .card:nth-child(4n+2){border-top-color:var(--fire)}
+.cards.top .card:nth-child(4n+3){border-top-color:var(--water)}
+.cards.top .card:nth-child(4n){border-top-color:var(--air)}
+.cards h3{font-size:24px}
+
+/* вкладки Стихий */
+.etabs-wrap{margin:30px 0 8px}
+.etabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.etabs button{font-family:var(--serif);font-size:25px;font-weight:600;padding:16px 10px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);transition:.2s;border-top:8px solid var(--c)}
+.etabs button[data-t=earth]{--c:var(--earth)}
+.etabs button[data-t=fire]{--c:var(--fire)}
+.etabs button[data-t=water]{--c:var(--water)}
+.etabs button[data-t=air]{--c:var(--air)}
+.etabs button:hover{transform:translateY(-3px)}
+.etabs button.on{background:var(--c);color:#fff;border-color:var(--c)}
+.epanel{display:none;margin-top:14px;background:#fff;border:1px solid var(--line);border-left:10px solid var(--c);border-radius:16px;padding:26px 30px;animation:fade .4s}
+.epanel.on{display:block}
+.epanel[data-t=earth]{--c:var(--earth)}
+.epanel[data-t=fire]{--c:var(--fire)}
+.epanel[data-t=water]{--c:var(--water)}
+.epanel[data-t=air]{--c:var(--air)}
+.epanel p{margin-bottom:14px;font-size:18px}
+.chips2{display:flex;gap:10px;flex-wrap:wrap}
+.chips2 span{padding:7px 16px;border-radius:999px;background:var(--milk);border:1px solid var(--line);font-size:15px}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+.path{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:10px}
+.path .card{position:relative;padding-top:48px}
+.path .n{position:absolute;top:-1px;left:22px;background:var(--gold);color:#fff;font-weight:600;font-size:12px;letter-spacing:.1em;padding:7px 14px;border-radius:0 0 10px 10px}
+.path h3{font-size:24px}
+
+.position{background:#fff;border:1px solid var(--line);border-radius:22px;padding:48px}
+.position h2{margin-bottom:18px}
+
+/* программа */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px}
+.chips button{padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-family:var(--sans);font-size:15px;font-weight:600;cursor:pointer;transition:.2s;display:flex;align-items:center;gap:8px}
+.chips button:hover{border-color:var(--ink)}
+.chips button.on{background:var(--ink);color:var(--milk);border-color:var(--ink)}
+.chips .dot{width:10px;height:10px}
+.weeks{display:flex;flex-direction:column;gap:18px}
+.week{background:#fff;border:1px solid var(--line);border-left:10px solid var(--c,var(--gold));border-radius:16px;padding:26px 28px;display:grid;grid-template-columns:110px 1fr;gap:22px;transition:.3s}
+.week:hover{transform:translateX(4px);box-shadow:0 14px 36px rgba(35,33,32,.09)}
+.week.hide{display:none}
+.week .num{font-family:var(--serif);font-size:20px;color:var(--c,var(--gold));font-weight:700;line-height:1.2}
+.week .num small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-weight:500;margin-top:4px}
+.week h3{font-size:25px;margin-bottom:6px}
+.week p{margin:0;font-size:16px;color:var(--soft)}
+.week.earth{--c:var(--earth)}.week.fire{--c:var(--fire)}.week.water{--c:var(--water)}.week.air{--c:var(--air)}
+.week.mix1{border-image:linear-gradient(180deg,var(--earth),var(--fire)) 1;border-radius:0;--c:var(--earth)}
+.week.mix2{border-image:linear-gradient(180deg,var(--fire),var(--earth)) 1;border-radius:0;--c:var(--fire)}
+.week.mix3{border-image:linear-gradient(180deg,var(--water),var(--fire)) 1;border-radius:0;--c:var(--water)}
+.week.mix4{border-image:linear-gradient(180deg,var(--air),var(--water)) 1;border-radius:0;--c:var(--air)}
+.week .ph{margin-top:16px;aspect-ratio:16/9;max-width:520px}
+
+.products .card{border-top-width:5px}
+
+.master .two{align-items:center}
+
+/* тарифы */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;flex-direction:column;transition:.25s;position:relative}
+.plan:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(35,33,32,.12)}
+.plan.main{border:2px solid var(--gold)}
+.plan .flag{position:absolute;top:-14px;left:28px;background:var(--gold);color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;padding:6px 14px;border-radius:999px}
+.plan h3{font-size:30px}
+.plan .price{font-family:var(--serif);font-size:56px;font-weight:700;margin:10px 0 4px}
+.plan .price s{font-size:26px;color:var(--soft);font-weight:500;margin-right:8px}
+.plan .price small{font-size:20px;font-weight:600}
+.plan p.note{font-size:15px;color:var(--soft)}
+.plan .btn{margin-top:auto;text-align:center}
+.accept{margin-top:26px;font-size:14px;color:var(--soft);text-align:center}
+
+details.faq{border-bottom:1px solid var(--line);padding:20px 0}
+details.faq summary{cursor:pointer;font-family:var(--serif);font-size:25px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:14px;transition:.2s}
+details.faq summary:hover{color:var(--gold)}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--gold);font-size:30px;line-height:1;transition:transform .25s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{margin:14px 0 0;color:var(--soft)}
+
+.author .ph{aspect-ratio:3/4;max-width:360px}
+.final{text-align:center}
+.final h2{max-width:780px;margin:0 auto 18px}
+.final .btns{justify-content:center}
+
+/* оферта */
+.docs{border-top:1px solid var(--line);padding:30px 0 0}
+.docs details{border-bottom:1px solid var(--line);padding:18px 0}
+.docs summary{cursor:pointer;font-family:var(--serif);font-size:23px;font-weight:600;color:var(--gold)}
+.docs .doc{margin-top:18px;color:var(--soft);font-size:15.5px}
+.docs .doc h3{font-family:var(--sans);font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 8px}
+.docs .doc p{margin:0 0 10px}
+
+footer{border-top:1px solid var(--line);padding:38px 0 90px;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+footer a,footer .lnk{color:var(--soft)}
+
+/* окно с офертой */
+#omodal{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;background:rgba(35,33,32,.55);padding:20px}
+#omodal.open{display:flex}
+#omodal .box{background:var(--milk);border-radius:22px;max-width:820px;width:100%;max-height:88vh;display:flex;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#omodal .hd{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:26px;font-weight:600}
+#omodal .x{cursor:pointer;border:0;background:var(--ink);color:var(--milk);width:38px;height:38px;border-radius:50%;font-size:20px;line-height:1}
+#omodal .bd{padding:6px 26px 26px;overflow:auto}
+#omodal .doc{color:var(--soft);font-size:15.5px}
+#omodal .doc h3{font-family:var(--sans);font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 8px}
+#omodal .doc p{margin:0 0 10px}
+
+/* липкая кнопка */
+.stick{position:fixed;left:50%;transform:translate(-50%,120px);bottom:16px;z-index:90;transition:transform .35s;display:none}
+.stick.show{transform:translate(-50%,0)}
+
+@media(max-width:860px){
+  .topbar .wrap{grid-template-columns:auto 1fr auto}
+  .mnu{justify-self:center}
+  .hero .grid,.two,.path{grid-template-columns:1fr;gap:34px}
+  .path{gap:22px}
+  .etabs{grid-template-columns:repeat(2,1fr)}
+  .week{grid-template-columns:1fr;gap:6px}
+  .position{padding:30px 24px}
+  section{padding:62px 0}
+  .hero .ph{aspect-ratio:4/5}
+  .mnu nav{left:auto;right:-60px;transform:none}
+  .stick{display:block}
+  .logo{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+.hero .hq{font-family:var(--serif);font-size:clamp(28px,3.6vw,40px);font-weight:600;line-height:1.18;margin:26px 0 16px;color:var(--ink)}
+.hero .ha{margin-top:0;font-size:19px}
+.hero .ha b{color:var(--ink);font-weight:600}
+.hero h1{font-size:clamp(46px,6.6vw,84px);white-space:nowrap}
+@media(max-width:520px){.hero h1{white-space:normal}}
+.hero .ha+.ha{margin-top:-4px}
+
+/* плавающая кнопка наверх */
+#totop{position:fixed;right:20px;bottom:20px;z-index:95;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold);background:var(--milk);color:var(--gold);font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(35,33,32,.18);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .3s,transform .3s,background .2s,color .2s}
+#totop.show{opacity:1;transform:none;pointer-events:auto}
+#totop:hover{background:var(--gold);color:#fff;transform:translateY(-3px)}
+@media(max-width:860px){#totop{right:14px;bottom:84px;width:46px;height:46px}}
+
+.plans{grid-template-columns:repeat(auto-fit,minmax(270px,480px));justify-content:center}
+
+.hero{padding-top:28px}
+.banner-wrap{margin-bottom:44px}
+.banner{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px -28px rgba(40,30,20,.45);line-height:0}
+.banner img{width:100%;height:auto;display:block}
+.hero .grid{grid-template-columns:1fr;max-width:820px;gap:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ph:not(.has-img){display:none}
+@media(max-width:700px){.banner{border-radius:16px}.banner-wrap{margin-bottom:30px}}
+
 </style>
-<meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
-<div id="root" data-l="ua" style="background:#0E0B10;color:#F3ECE0;width:100%">
-<input type="radio" name="lang" id="l-ua" class="lr" checked=""><input type="radio" name="lang" id="l-ru" class="lr">
-<div style="position:sticky;top:0;z-index:100;display:flex;justify-content:flex-end;gap:8px;padding:10px clamp(16px,4vw,48px);background:rgba(14,11,16,.92);border-bottom:1px solid #2E2433;font-family:'Manrope',sans-serif;font-size:14px"><label for="l-ua" class="sw sw-ua">UA</label><span style="color:#5B4A2A">/</span><label for="l-ru" class="sw sw-ru">RU</label></div>
-
+<div id="prog"></div>
+<div id="root" data-l="ua">
+<input type="radio" name="lang" id="l-ua" class="lr" checked><input type="radio" name="lang" id="l-ru" class="lr">
 <div class="ua">
-<!-- HERO -->
-<div class="sec hero" style="padding-top:clamp(48px,7vw,88px);padding-bottom:clamp(64px,9vw,120px)"><div class="smk" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
-<div class="in">
-<div class="topbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(48px,8vw,96px)">
-<span style="font-family:'Manrope',sans-serif;font-size:15px;letter-spacing:.16em;color:#E9CF98">AVKoven</span>
-<details class="mnu"><summary>Меню</summary><nav><a href="#pochemu-ua" onclick="this.closest('details').open=false">Чому Геката</a><a href="#programma-ua" onclick="this.closest('details').open=false">Програма</a><a href="#dlya-kogo-ua" onclick="this.closest('details').open=false">Для кого</a><a href="#tarify-ua" onclick="this.closest('details').open=false">Тарифи</a><a href="#voprosy-ua" onclick="this.closest('details').open=false">Запитання</a><a href="#avtor-ua" onclick="this.closest('details').open=false">Автор</a><a href="#shkola-ua" onclick="this.closest('details').open=false">Про школу</a><a href="#oferta" onclick="document.querySelector('#oferta details').open=true;this.closest('details').open=false">Оферта</a></nav></details>
-<a href="#programma-ua" style="font-family:'Manrope',sans-serif;font-size:15px;color:#D8CFD9;text-decoration:none;border-bottom:1px solid #5B4A2A">Ключі</a>
-</div>
-<img src="/images/hekate-keys.jpg" alt="Геката з трьома ключами в розкритих долонях" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-bottom:48px">
-<p class="eyebrow">Школа магії AVKoven: просування для езотериків</p>
-<p style="font-family:'Manrope',sans-serif;font-size:clamp(24px,3.2vw,38px);font-weight:700;color:#F6D04D;margin:0 0 6px">Курс:</p>
-<h1 class="hero-h">Ключі Гекати</h1>
-<p style="font-family:'Manrope',sans-serif;font-size:clamp(19px,2.2vw,24px);line-height:1.55;color:#E4DCE6;margin:0 0 14px;max-width:820px">Ви знаєте багато, а заробляєте мало. Три місяці, щоб відкрити двері, за якими ваші знання перетворюються на дохід, який вас влаштовує.</p>
-<p style="font-family:'Manrope',sans-serif;font-size:18px;line-height:1.6;color:#B9AEBC;margin:0 0 40px;max-width:820px">Без сорому перед початком, без провини за гроші і без страху майбутнього.</p>
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:32px">
-<a class="cta" href="#zapis-ua">Хочу отримати ключі</a>
-<a class="btn2" href="#programma-ua">Дивитися програму</a>
-</div>
-<p style="font-family:'Manrope',sans-serif;font-size:15px;color:#B9AEBC;margin:0">Старт у неділю, 13 грудня · 3 місяці навчання в Telegram · прямі ефіри в Zoom</p>
-</div>
+<div class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top-ua">AVKoven</a>
+    <details class="mnu">
+      <summary>Меню</summary>
+      <nav>
+        <a href="#code-ua" onclick="this.closest('details').open=false">Що таке код</a>
+        <a href="#program-ua" onclick="this.closest('details').open=false">Програма</a>
+        <a href="#for-ua" onclick="this.closest('details').open=false">Для кого</a>
+        <a href="#plans-ua" onclick="this.closest('details').open=false">Тарифи</a>
+        <a href="#faq-ua" onclick="this.closest('details').open=false">Питання</a>
+        <a href="#author-ua" onclick="this.closest('details').open=false">Автор</a>
+        <a href="#oferta" onclick="openOferta();this.closest('details').open=false;return false">Оферта</a>
+      </nav>
+    </details>
+    <div class="langs"><label for="l-ua" class="sw sw-ua">UA</label><i>/</i><label for="l-ru" class="sw sw-ru">RU</label></div>
+  </div>
 </div>
 
-<!-- МИФ -->
-<div class="sec" id="pochemu-ua" style="background:#130F17">
-<div class="in">
-<p class="eyebrow">Чому Геката</p>
-<h2 class="h2">Вона стоїть на роздоріжжі й тримає ключі</h2>
-<p class="p">Гекату малюють із ключами в руках. Вона стоїть там, де людина обирає дорогу, і відчиняє лише ті двері, до яких вона готова.</p>
-<p class="p">Така сама історія і в езотерика. Навчання давно позаду, сил вистачає, знання справжні, а двері до грошей лишаються замкненими. Причина майже ніколи не в маркетингу. Замок усередині, і до нього підходить лише свій ключ.</p>
-<p class="p">Цей курс про три такі ключі.</p>
-<img src="/images/crossroads.jpg" alt="Геката на нічному роздоріжжі: три ключі на камені, смолоскипи та потрійний місяць" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-top:40px">
-</div>
-</div>
+<main id="top-ua">
 
-<!-- ВЫ ДАВНО СОБИРАЕТЕСЬ -->
-<div class="sec">
-<div class="in">
-<p class="eyebrow2">Знайомо?</p>
-<h2 class="h2">Ви давно збираєтеся, але поки не виходить</h2>
-<ul class="list">
-<li>Назвати ціну своєї роботи й не вибачатися за неї.</li>
-<li>Написати пост про те, що ви вмієте, і натиснути кнопку публікації.</li>
-<li>Взяти гроші за консультацію й не відчути, що вкрали.</li>
-<li>Вести блог або групу довше двох тижнів після першого результату, який не виправдав очікувань.</li>
-<li>Упакувати те, що ви знаєте, у продукт, який продається без вас.</li>
-<li>Перестати віддавати безкоштовно те, на що пішли роки.</li>
-</ul>
-</div>
-</div>
+<!-- ПЕРВЫЙ ЭКРАН -->
+<section class="hero">
+  <div class="smoke" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap banner-wrap"><figure class="banner"><img src="images/kod-hero.jpg" width="1774" height="887" alt="Код Стихий" fetchpriority="high"></figure></div>
+  <div class="wrap grid">
+    <div>
+      <div class="school">Школа AVKoven</div>
+      <h1 class="sr">Код Стихій</h1>
+      <p class="hq">Чому одне у вашому житті йде легко, а інше роками стоїть на місці?</p>
+      <p class="lead ha"><b>Там, де йде легко, ви живете по-своєму.</b> Там, де стоїть на місці, ви живете за чужими схемами: чужими порадами, методиками та алгоритмами. У кожної людини своє поєднання Стихій, і те, що працює в інших, вам може просто не підходити.</p>
+      <p class="lead ha">Таких поєднань дванадцять. Ваше називається парною Стихією, і це і є <b>Код Стихій</b>: він показує, як у вас влаштовані гроші, здоров'я та стосунки і які алгоритми підходять саме вам. <b>Яка пара ваша?</b> За 12 тижнів ви пройдете очищення, знайдете свій код і отримаєте готовий продукт: з ним ви зможете повноцінно консультувати й добре заробляти на консультаціях.</p>
+      <div class="facts">
+        <div><span class="dot e"></span><span class="dot f"></span><span class="dot w"></span><span class="dot a"></span> Старт у понеділок, 14 грудня</div>
+        <div>Онлайн, російською</div>
+        <div>350 євро</div>
+      </div>
+      <div class="btns">
+        <a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Виявити свій Код Стихій</a>
+        <a class="btn ghost" href="#program-ua">Дивитися програму</a>
+      </div>
+      <p class="small" style="margin:18px 0 0">Впізнали себе? Вам сюди.</p>
+    </div>
+  </div>
+</section>
+<div class="fourbar"><i></i><i></i><i></i><i></i></div>
 
-<!-- ЕСЛИ ВЫ -->
-<div class="sec" style="background:#130F17">
-<div class="in">
-<p class="eyebrow2">Впізнаєте себе?</p>
-<h2 class="h2">Якщо ви…</h2>
-<div class="row">
-<div class="card">Пройшли багато курсів, а дохід залишається на рівні хобі.</div>
-<div class="card">Раніше заробляли, потім клієнти пішли, і ви так і не зрозуміли чому.</div>
-<div class="card">Відчуваєте, що духовно давно виросли, а фінансово залишилися на колишньому місці.</div>
-<div class="card">Берете гроші й одразу хочете виправдатися, скинути ціну або додати бонус.</div>
-<div class="card">Дивитеся на колег, у яких знань менше, а клієнтів більше, і злитеся на себе.</div>
-<div class="card">Боїтеся, що після вашої роботи з людиною щось піде не так і провина ляже на вас.</div>
-<div class="card">Не знаєте, де вас взагалі почують, і витрачаєте сили на всі соцмережі одразу.</div>
-<div class="card">Копіюєте інших езотериків, а потім вигораєте, бо говорите не своїм голосом.</div>
-</div>
-</div>
-</div>
+<!-- УЗНАВАНИЕ -->
+<section>
+  <div class="wrap two">
+    <div class="rv">
+      <div class="eyebrow">Ви напевно помічали</div>
+      <h2>Впізнаєте себе?</h2>
+      <p class="lead">Якщо хоча б два пункти про вас, читайте далі: далі про те, як це влаштоване.</p>
+    </div>
+    <ul class="dots rv">
+      <li>Поруч з одними людьми ви оживаєте, а після інших треба приходити до тями.</li>
+      <li>В одній сфері все складається саме, а в іншій ви стараєтесь, але результат не росте.</li>
+      <li>Здоров'я нагадує про себе в одних і тих самих місцях, і ви не розумієте, з чим це пов'язано.</li>
+      <li>Одні рішення даються легко, а до інших ви повертаєтесь тижнями.</li>
+      <li>Ви відчуваєте, що маєте дар або сильну сторону, але не розумієте, як її застосувати.</li>
+    </ul>
+  </div>
+</section>
 
-<!-- ДО / ПОСЛЕ -->
-<div class="sec">
-<div class="in">
-<p class="eyebrow">Що зміниться</p>
-<h2 class="h2">Як зміниться ваша грошова поведінка</h2>
-<img src="/images/money-heli.jpg" alt="Таролог у вертольоті над містом із трьома картами Таро в руці, усміхається" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin:0 0 36px" loading="lazy">
-<div class="ba"><div class="before"><span class="tag">До курсу</span>Знаю багато, але на питання про ціну червонію й починаю пояснювати, чому так дорого.</div><div class="after"><span class="tag">Після курсу</span>Називаю ціну спокійно і не додаю, що можна домовитися.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курсу</span>Отримую оплату й відчуваю провину, ніби взяла зайве.</div><div class="after"><span class="tag">Після курсу</span>Розумію, за що саме мені платять, і приймаю гроші без виправдань.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курсу</span>Пишу всюди потроху й ніде не зростаю.</div><div class="after"><span class="tag">Після курсу</span>Знаю свій майданчик і свій спосіб говорити, і сили йдуть в одне місце.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курсу</span>Кожен клієнт іде після однієї консультації.</div><div class="after"><span class="tag">Після курсу</span>Знаю, що запропонувати людині далі, і роблю це без тиску.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курсу</span>Увесь дохід тримається на тому, що я сама працюю щодня.</div><div class="after"><span class="tag">Після курсу</span>Частина доходу приходить без моєї особистої присутності.</div></div>
-</div>
-</div>
+<!-- ЧТО ТАКОЕ КОД -->
+<section id="code-ua" class="alt">
+  <div class="wrap">
+    <div class="narrow rv">
+      <div class="eyebrow">Що таке Код Стихій</div>
+      <h2>Ваша парна Стихія і є ваш код</h2>
+      <p class="lead">Наш світ створений чотирма Стихіями. Філософ Емпедокл назвав їх коренями всього сущого, а Карл Юнг, засновник аналітичної психології, описав чотири функції психіки, які співвідносять із чотирма Стихіями: у кожної людини є провідна, і коли вона спирається на неї, життя йде легко.</p>
+      <p class="lead">Той, хто зрозумів, як працювати зі Стихіями, отримує успіх у всіх своїх справах: у грошах, у стосунках, у здоров'ї та в будь-якій справі, за яку береться. Код Стихій збирає ці знання в зрозумілу систему. Натисніть на Стихію, щоб побачити, за що вона відповідає.</p>
+    </div>
+    <div class="etabs-wrap rv">
+      <div class="etabs">
+        <button class="on" data-t="earth">Земля</button>
+        <button data-t="fire">Вогонь</button>
+        <button data-t="water">Вода</button>
+        <button data-t="air">Повітря</button>
+      </div>
+      <div class="epanel on" data-t="earth">
+        <p>Тут і зараз, рід, опора. Структура, на якій стоїть ваше життя, і програми роду, які ви несете з собою.</p>
+        <div class="chips2"><span>Земля і Вогонь</span><span>Земля і Вода</span><span>Земля і Повітря</span></div>
+      </div>
+      <div class="epanel" data-t="fire">
+        <p>Енергія, харизма, лідерство. Сила діяти, розкриватися й вести за собою.</p>
+        <div class="chips2"><span>Вогонь і Земля</span><span>Вогонь і Вода</span><span>Вогонь і Повітря</span></div>
+      </div>
+      <div class="epanel" data-t="water">
+        <p>Емоції, глибина, майбутнє. Почуття, інтуїція й той потік, що веде вас до людей.</p>
+        <div class="chips2"><span>Вода і Земля</span><span>Вода і Вогонь</span><span>Вода і Повітря</span></div>
+      </div>
+      <div class="epanel" data-t="air">
+        <p>Слово, думка, минуле. Те, що ви кажете, думаєте й несете у світ.</p>
+        <div class="chips2"><span>Повітря і Земля</span><span>Повітря і Вогонь</span><span>Повітря і Вода</span></div>
+      </div>
+    </div>
+    <div class="narrow rv" style="margin-top:30px">
+      <p>Кожна людина живе не в одній Стихії, а в поєднанні двох. Це і є її парна Стихія. Таких пар дванадцять, і порядок у парі важливий: Земля і Вогонь живуть інакше, ніж Вогонь і Земля. У своїй парі людина живе роками. Тому її й називають кодом: вона задає, як у вас влаштоване життя.</p>
+      <p>Коли ви знаєте свій код, вам стає зрозуміло:</p>
+    </div>
+    <div class="cards top rv">
+      <div class="card"><h3>Звідки йдуть гроші</h3><p>Який шлях до доходу вам підходить і в якому темпі вам працювати, щоб дохід був стійким.</p></div>
+      <div class="card"><h3>Що підтримує здоров'я</h3><p>Якої Стихії вам бракує, щоб почуватися добре, і що її поповнює.</p></div>
+      <div class="card"><h3>З ким складаються стосунки</h3><p>З ким у вас виходить легко, а з ким потрібні зусилля, і чому.</p></div>
+      <div class="card"><h3>Де ваше місце</h3><p>Яка робота, який майданчик і який спосіб подачі вам підходять.</p></div>
+    </div>
+  </div>
+</section>
 
-<!-- МАНИФЕСТ -->
-<div class="sec manifest">
-<div class="in">
-<p class="eyebrow">Головна думка курсу</p>
-<h2 class="h2">Знання не лікують сором</h2>
-<p class="p">Ви можете пройти всі курси світу з просування, продажів і особистого бренду й усе одно не натиснути кнопку. Річ не в техніці.</p>
-<p class="p">Сором каже, що ви ще недостатньо хороші. Провина шепоче, що брати гроші за духовне нечесно. Страх майбутнього питає: а якщо я допоможу людині, а потім із нею щось станеться, і винною опинюся я. Поки ці три голоси сидять за одним столом із вами, будь-яка воронка, будь-який пост і будь-який тариф працюють на півсили або не працюють узагалі.</p>
-<p class="p">Тому курс влаштований навпаки, ніж заведено. Він побудований за методологією, яка підходить саме езотерикам. Це не черговий курс, де всі говорять про успіх і чекають, що ви знайдете мотивацію в собі. На курсі Ключі Гекати ви пропрацюєте ці три голоси: сором, провину і страх майбутнього. А просування і продажі ви будуватимете вже не навпомацки, а з чітким розумінням, як це робити, навіщо і кому це потрібно, і який дохід у вас буде, коли ви застосуєте те, що отримали на навчанні.</p>
-<p class="p">Курс підійде кожному практику, який не просто хоче, а справді прагне отримати результат. Методика побудована так, що результат стає закономірним наслідком кроків, які ви проходите.</p>
-</div>
-</div>
-
-<!-- ПОЗИЦИЯ -->
-<div class="sec" style="background:#F3ECE0"><div class="in"><p class="eyebrow" style="color:#8A6A2A">Наша позиція</p><h2 class="h2" style="color:#1B1420">Езотерика може годувати</h2><p class="p" style="color:#3A2F42">Езотерика не зобов'язана бути служінням, на яке ви віддаєте себе без залишку. Це професія і напрям, які можуть давати людині достаток і спокійне життя: просторий будинок, надійну машину, хорошу освіту дітям і онукам. Знання не повинні робити вас бідними та виснаженими.</p><p class="p" style="color:#3A2F42">Ви розвиваєтеся не лише заради себе, а допомагаючи іншим людям. Але себе в цій формулі теж не можна втрачати. Езотерик, який живе в комфорті, допомагає довше, глибше і спокійніше, ніж той, хто вичавлює з себе останнє.</p></div></div>
-
-<!-- ДЛЯ КОГО -->
-<div class="sec" id="dlya-kogo-ua">
-<div class="in">
-<p class="eyebrow">Для кого</p>
-<h2 class="h2">Кому підійдуть Ключі Гекати</h2>
-<img src="/images/audience-park.jpg" alt="Викладачка проводить заняття просто неба для групи жінок у парку" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin:0 0 36px" loading="lazy">
-<div class="row">
-<div class="card">Тарологам, Астрологам, Рунологам, Цілителям, Розстановникам, практикам Рейкі, Цигун і Медитацій та ведучим груп, у яких знань багато, а доходу майже немає. Езотерикам усіх напрямів.</div>
-<div class="card">Тим, хто раніше заробляв на практиці, потім зловив відкат після виходу в соцмережі й перестав отримувати гроші та не розуміє, що сталося.</div>
-<div class="card">Тим, хто бачить, що вийшов на інший духовний рівень, а в грошах до нього не дотягує.</div>
-<div class="card">Тим, хто готовий до наступного кроку, до реалізації себе в новому фінансовому ключі, але не знає, де цей ключ і куди його вставити. Геката, богиня-ключниця, допомагає саме в цьому.</div>
-</div>
-<p class="p" style="margin-top:32px">Курс не підійде тим, хто шукає чарівну паличку й не готовий працювати над собою, а також релігійним фанатикам. Ключ потрібно повернути своєю рукою.</p>
-<img src="/images/door-camper.jpg" alt="Таролог записує відео з розкладом Таро біля автобудинка на березі моря, поруч чоловік готує їжу" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-top:40px">
-</div>
-</div>
+<!-- КАК УСТРОЕН КУРС -->
+<section>
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Як влаштований курс</div>
+      <h2>Як ви знайдете свій код за 12 тижнів</h2>
+      <p class="lead narrow" style="margin-bottom:30px">Ви не читаєте про Стихії, а проходите їх на собі. Щотижня одна тема, медитації, очищення й усвідомлення.</p>
+    </div>
+    <div class="path rv">
+      <div class="card"><span class="n">КРОК 1 · ТИЖНІ 1 ДО 5</span><h3>Ви знайомитеся зі Стихіями</h3><p>Земля, Вогонь, Вода і Повітря по черзі. Ви проживаєте кожну, очищаєте те, що в ній застрягло, і дізнаєтесь, як вона у вас проявляється.</p></div>
+      <div class="card"><span class="n">КРОК 2 · ТИЖНІ 6 ДО 9</span><h3>Ви знаходите свій код</h3><p>Дванадцять парних Стихій. До кінця дев'ятого тижня ви знаєте, яка пара ваша і в якому стані у вас гроші, здоров'я та стосунки.</p></div>
+      <div class="card"><span class="n">КРОК 3 · ТИЖНІ 10 ДО 12</span><h3>Ви застосовуєте свій код</h3><p>Мотивація людей, стосунки та робота з грошима за Стихіями. На виході у вас готовий продукт для повноцінних консультацій.</p></div>
+    </div>
+  </div>
+</section>
 
 <!-- ПРОГРАММА -->
-<div class="sec" id="programma-ua" style="background:#130F17">
-<div class="in">
-<p class="eyebrow">Програма</p>
-<h2 class="h2">Три місяці, три ключі</h2>
-<p class="p" style="margin-bottom:40px">Кожен місяць відчиняє свої двері. Уроки проходять лекціями й окремо медитаціями. На лекції ви побачите корінь своєї проблеми, явної або глибинної, а після лекції медитація допоможе вам із нею впоратися. На курсі 12 уроків, а 13-й урок, випускний. Щотижня в нас прямий ефір. Починаємо в неділю, 13 грудня. Практика йде з самого початку: уже під час курсу ви робите перші кроки до заробітку, і багато учнів починають заробляти вже під час навчання. Курс побудований саме на цьому.</p>
+<section id="program-ua" class="alt">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Програма</div>
+      <h2>Тиждень за тижнем</h2>
+      <p class="lead narrow" style="margin-bottom:26px">Колір ліворуч підказує, яка Стихія веде тиждень. Оберіть Стихію, і залишаться лише її тижні.</p>
+    </div>
+    <div class="chips">
+      <button class="on" data-f="all">Усі тижні</button>
+      <button data-f="earth"><span class="dot e"></span>Земля</button>
+      <button data-f="fire"><span class="dot f"></span>Вогонь</button>
+      <button data-f="water"><span class="dot w"></span>Вода</button>
+      <button data-f="air"><span class="dot a"></span>Повітря</button>
+      <button data-f="pair">Пари</button>
+      <button data-f="use">Практика</button>
+    </div>
+    <div class="weeks">
+      <div class="week" data-g="all intro">
+        <div class="num">Тиждень 1<small>Знайомство</small></div>
+        <div><h3>Знайомство зі Стихіями</h3><p>У чому сила Стихій. Як Земля, Вогонь, Вода і Повітря допомагають людині й як можуть калічити її життя, якщо їх не розуміти.</p></div>
+      </div>
+      <div class="week earth" data-g="all earth">
+        <div class="num">Тиждень 2<small>Земля</small></div>
+        <div><h3>Рід, пам'ять і опора</h3><p>Рід, предки, родові програми. Де в роду щось не зрослося і як це тягнеться у ваше життя. Медитації та очищення.</p>
+          <figure class="ph" data-img="images/kod-zemlya.jpg" style="--c:var(--earth)"><span><b>Земля</b>Чорний камінь, темна сіль і старий залізний ключ на світлому мармурі.</span></figure></div>
+      </div>
+      <div class="week fire" data-g="all fire">
+        <div class="num">Тиждень 3<small>Вогонь</small></div>
+        <div><h3>Відвага та імпульс</h3><p>Коли все виходить, але страшно розкритися й іти за своїми ідеями. Багато знаєш і не дієш. Відвага, імпульс, очищення, усвідомлення.</p>
+          <figure class="ph" data-img="images/kod-ogon.jpg" style="--c:var(--fire)"><span><b>Вогонь</b>Рука над чашею, червоне полум'я й червона тканина.</span></figure></div>
+      </div>
+      <div class="week water" data-g="all water">
+        <div class="num">Тиждень 4<small>Вода</small></div>
+        <div><h3>Повернення до людей і до потоку</h3><p>Відхід у себе й небажання бути з людьми, хоча без спілкування немає ні клієнтів, ні продажів. Повернення в потік і до людей. Очищення та медитації.</p>
+          <figure class="ph" data-img="images/kod-voda.jpg" style="--c:var(--water)"><span><b>Вода</b>Прозора чаша з блакитною водою, у відображенні обличчя жінки.</span></figure></div>
+      </div>
+      <div class="week air" data-g="all air">
+        <div class="num">Тиждень 5<small>Повітря</small></div>
+        <div><h3>Слово, думка і сором</h3><p>Сором, думки та інтуїція, які людина несе у світ. Занурення й очищення.</p>
+          <figure class="ph" data-img="images/kod-vozduh.jpg" style="--c:var(--air)"><span><b>Повітря</b>Розкрита книга, над нею здіймається сірий дим.</span></figure></div>
+      </div>
+      <div class="week mix1" data-g="all pair">
+        <div class="num">Тиждень 6<small>Парні Стихії</small></div>
+        <div><h3>Земля з Вогнем, Водою і Повітрям</h3><p>Що таке парна Стихія і навіщо її знати. Шукаємо свою силу в парах: міста, бізнес, гроші, здоров'я, стосунки.</p></div>
+      </div>
+      <div class="week mix2" data-g="all pair">
+        <div class="num">Тиждень 7<small>Парні Стихії</small></div>
+        <div><h3>Вогонь із Землею, Водою і Повітрям</h3><p>Стосунки, можливості, здоров'я, гроші.</p></div>
+      </div>
+      <div class="week mix3" data-g="all pair">
+        <div class="num">Тиждень 8<small>Парні Стихії</small></div>
+        <div><h3>Вода із Землею, Вогнем і Повітрям</h3><p>Стосунки, здоров'я, можливості.</p></div>
+      </div>
+      <div class="week mix4" data-g="all pair">
+        <div class="num">Тиждень 9<small>Ваша пара</small></div>
+        <div><h3>Повітря із Землею, Вогнем і Водою</h3><p>До кінця тижня ви знаєте, яка парна Стихія ваша: в якому стані у вас гроші, здоров'я та стосунки з колегами й з парою.</p></div>
+      </div>
+      <div class="week" data-g="all use">
+        <div class="num">Тиждень 10<small>Люди</small></div>
+        <div><h3>Як мотивувати людей за Стихіями</h3><p>Якої Стихії бракує людині для здоров'я, як працює мотивація у стосунках і в команді.</p></div>
+      </div>
+      <div class="week" data-g="all use">
+        <div class="num">Тиждень 11<small>Стосунки</small></div>
+        <div><h3>Стосунки за Стихіями</h3><p>Лекція про взаємодію: які поєднання Стихій підходять саме вам.</p></div>
+      </div>
+      <div class="week" data-g="all use">
+        <div class="num">Тиждень 12<small>Гроші</small></div>
+        <div><h3>Робота й гроші</h3><p>Які Стихії підходять для вибору соцмереж, онлайну й офлайну, в якому темпі працювати, щоб приходив хороший дохід.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<img src="/images/keys.jpg" alt="Три ключі Гекати з символами місяця, пентаграми й сонця на темному оксамиті" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-bottom:36px">
-<div class="month">
-<p class="eyebrow">Місяць перший · 4 уроки</p>
-<h3 class="mh">Перший ключ: дозвіл</h3>
-<p class="lp" style="margin-bottom:22px">Глибоке пропрацювання того, що зупиняє на старті. Анна Вікторівна знає цю систему зсередини, і на цьому курсі ця частина не оминається, на відміну від більшості курсів. Багато хто недооцінює пропрацювання сорому, провини й страху, а езотерику його потрібно пропрацювати тим більше, бо це людина з тонкою душевною організацією.</p>
-<div class="lesson"><span class="num">1</span><div><h4 class="lt">Сором почати</h4><p class="lp">Звідки береться відчуття, що потрібно ще повчитися й дозріти, і чому воно залишається з вами, скільки б курсів ви не пройшли. Саме воно відкладає ваш перший крок.</p></div></div>
-<div class="lesson"><span class="num">2</span><div><h4 class="lt">Провина за те, що ви берете гроші</h4><p class="lp">Де у вас живе переконання, що за духовне платити не можна, і чия це установка насправді.</p></div></div>
-<div class="lesson"><span class="num">3</span><div><h4 class="lt">Страх майбутнього</h4><p class="lp">З чим вам доведеться попрощатися, щоб познайомитися із собою майбутнім, з багатим езотериком. Страх втратити себе живе там, де багатий езотерик викликає осуд. Цю тему ми пропрацьовуємо на уроці.</p></div></div>
-<div class="lesson"><span class="num">4</span><div><h4 class="lt">Живий ефір місяця</h4><p class="lp">Закріплюємо все, що піднялося за три уроки, і Анна Вікторівна відповідає на всі ваші запитання.</p></div></div>
-<p class="res"><span>Результат.</span> Ви перестаєте гальмувати на старті й берете гроші спокійно.</p>
-</div>
+<!-- ПРОДУКТЫ -->
+<section>
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Що у вас буде наприкінці</div>
+      <h2>Ваш код і готовий продукт на його основі</h2>
+      <p class="lead narrow" style="margin-bottom:30px">Ви заберете з курсу не конспект, а чотири готові напрями для консультацій. З ними можна вести людей один на один, збирати групи й допомагати підприємцям.</p>
+    </div>
+    <div class="cards top rv">
+      <div class="card"><h3>Діагностика парної Стихії</h3><p>Людина дізнається свою провідну Стихію і те, де в неї гроші, здоров'я та прорив.</p></div>
+      <div class="card"><h3>Медитації за Стихіями</h3><p>Особисті й у групі.</p></div>
+      <div class="card"><h3>Стихії у стосунках</h3><p>Добір і взаємодія партнерів.</p></div>
+      <div class="card"><h3>Стихії в роботі та грошах</h3><p>Мотивація людей, вибір майданчика й темпу.</p></div>
+    </div>
+    <div class="rv" style="margin-top:44px">
+      <h3 style="font-size:32px;margin-bottom:18px">З ким ви зможете працювати</h3>
+    </div>
+    <div class="cards top rv">
+      <div class="card"><h3>Один на один</h3><p>Ви розбираєте людину за її парною Стихією: де в неї гроші, здоров'я та стосунки і що саме їй підходить. Це повноцінна консультація, на якій можна добре заробляти.</p></div>
+      <div class="card"><h3>Групи</h3><p>Ви ведете групи: розбираєте учасників за Стихіями, проводите медитації та допомагаєте кожному знайти свій код.</p></div>
+      <div class="card"><h3>Підприємці</h3><p>Ви допомагаєте тим, хто заплутався в бізнесі й кому бракує енергії для розвитку: дивитеся, якої Стихії їм бракує і як її поповнити.</p></div>
+    </div>
+  </div>
+</section>
 
-<div class="month">
-<p class="eyebrow">Місяць другий · 4 уроки</p>
-<h3 class="mh">Другий ключ: голос</h3>
-<p class="lp" style="margin-bottom:22px">Знаходимо, де і яким голосом вам говорити, щоб до вас ішли самі.</p>
-<div class="lesson"><span class="num">1</span><div><h4 class="lt">Ваша Стихія</h4><p class="lp">Визначаємо, яка зі Стихій у вас проявлена найсильніше, і вчимося показувати її так, щоб людям було легше вам довіряти. Один із найважливіших уроків курсу.</p></div></div>
-<div class="lesson"><span class="num">2</span><div><h4 class="lt">Ваша родзинка</h4><p class="lp">Позиціонування без вигорання і без копіювання інших. Знаходимо те, чим ви відрізняєтеся від тисячі езотериків, і чому за вами цікаво стежити.</p></div></div>
-<div class="lesson"><span class="num">3</span><div><h4 class="lt">Ваш майданчик</h4><p class="lp">З'ясовуємо, яка соцмережа підходить вашому темпераменту і принесе найбільше результату, а які стануть допоміжними. Де ви звучите легко й можете тримати темп роками, а не місяць.</p></div></div>
-<div class="lesson"><span class="num">4</span><div><h4 class="lt">Розбір онлайн: чого бракує саме вам</h4><p class="lp">Жива зустріч, де Анна Вікторівна дивиться на вашу ситуацію й допомагає побачити ваші сильні сторони і те, що підсилить вас удесятеро: те, що у вас уже є і на що ви раніше не звертали уваги. Тут же Анна Вікторівна передає знання так, як вони передаються від учителя до учня.</p></div></div>
-<p class="res"><span>Результат.</span> Ви знаєте свій майданчик, свою Стихію, свою родзинку і говорите своїм голосом.</p>
-</div>
+<!-- ПОЗИЦИЯ -->
+<section class="alt">
+  <div class="wrap narrow rv">
+    <div class="position">
+      <div class="eyebrow">Наша позиція</div>
+      <h2>Знання мають годувати</h2>
+      <p>Знання про Стихії не зобов'язані бути служінням, на яке ви віддаєте себе без залишку. Це професія й напрям, який може давати людині достаток і спокійне життя. Знання не повинні робити вас бідним і втомленим.</p>
+      <p>Ви розвиваєтесь не лише заради себе, а допомагаючи іншим людям. Але себе в цій формулі теж не можна втрачати. Консультант, який живе в комфорті, допомагає довше, глибше й спокійніше, ніж той, хто вичавлює з себе останнє.</p>
+    </div>
+  </div>
+</section>
 
-<div class="month">
-<p class="eyebrow">Місяць третій · 4 уроки</p>
-<h3 class="mh">Третій ключ: гроші</h3>
-<p class="lp" style="margin-bottom:22px">На третьому місяці ви монетизуєте все, що отримали: знання, пропрацьовані блоки й установки. Переводимо їх у дохід, який не залежить від вашої щоденної присутності.</p>
-<div class="lesson"><span class="num">1</span><div><h4 class="lt">Біль клієнта</h4><p class="lp">Як з'ясувати, із чим людина приходить насправді, і вибудувати роботу так, щоб вона хотіла вчитися у вас знову і знову, а ваші курси й консультації радила іншим. Тут Анна Вікторівна ділиться тим, чого сама вчилася десять років: SMM, маркетингу, веденню груп та особистим консультаціям.</p></div></div>
-<div class="lesson"><span class="num">2</span><div><h4 class="lt">Відео та монетизація без щоденного марафону</h4><p class="lp">Як не змушувати себе постійно знімати. Гроші приходять через автоматизацію, яку можна зібрати самотужки, без команди. Ви навчитеся залучати помічників, які коштують небагато, але працюють на всі сто відсотків.</p></div></div>
-<div class="lesson"><span class="num">3</span><div><h4 class="lt">Допродаж і легкі гроші</h4><p class="lp">Допродаж: це наступна пропозиція людині, яка вже у вас купила. Вчимося пакувати невелике знання в продукт і продавати його без вашої особистої участі. На такому продукті можна робити близько 2000 євро на місяць у легкості.</p></div></div>
-<div class="lesson"><span class="num">4</span><div><h4 class="lt">Стан Багатої Суки</h4><p class="lp">Підсумкове пропрацювання: знаходимо свої страхи майбутнього і прощаємося з минулим, яке тримає вас на колишньому рівні доходу. Вихід на великі гроші. Будуємо плани на нерухомість, землю, машини й навчання дітей та онуків. Коли ви пропрацюєте себе до цього рівня, такі покупки перестають бути мрією і стають завданням.</p></div></div>
-<p class="res"><span>Результат.</span> У вас є система, яка приводить клієнтів, продає і росте без виснаження.</p>
-</div>
-
-<div class="month" style="border-color:#5B4A2A">
-<p class="eyebrow">Урок 13</p>
-<h3 class="mh">Випускний</h3>
-<p class="lp">Заключний ефір після третього місяця: підбиваємо підсумки й дивимося, що ви отримали за ці три місяці.</p>
-</div>
-</div>
-</div>
-
-<!-- ВОЗРАЖЕНИЯ -->
-<div class="sec" id="voprosy-ua">
-<div class="in">
-<h2 class="h2">Запитання щодо навчання</h2>
-<div style="display:flex;flex-direction:column;gap:18px">
-<div class="card"><h3 class="q">А якщо в мене поки немає продукту, але я знаю, що в мені є сила?</h3><p class="a">Для цього в школі AVKoven є інший курс, Яблука Ідунн. Він вчить роботі з чакрами, виявленню магічної сили, розумінню себе і того, що ви можете дати цьому світу. На виході у вас готовий продукт, на якому можна консультувати й заробляти. Напишіть у службу підтримки, і підкажемо, з чого почати.</p><p style="margin:16px 0 0"><a class="supbtn" href="https://t.me/avsuport?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%AF%20%D0%B2%D1%96%D0%B4%D1%87%D1%83%D0%B2%D0%B0%D1%8E%2C%20%D1%89%D0%BE%20%D0%B2%20%D0%BC%D0%B5%D0%BD%D1%96%20%D1%94%20%D1%81%D0%B8%D0%BB%D0%B0%2C%20%D0%B0%D0%BB%D0%B5%20%D0%B2%20%D0%BC%D0%B5%D0%BD%D0%B5%20%D0%BF%D0%BE%D0%BA%D0%B8%20%D0%BD%D0%B5%D0%BC%D0%B0%D1%94%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%83.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B4%D1%96%D0%B7%D0%BD%D0%B0%D1%82%D0%B8%D1%81%D1%8F%20%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D0%B5%20%D0%BF%D1%80%D0%BE%20%D0%BA%D1%83%D1%80%D1%81%20%C2%AB%D0%AF%D0%B1%D0%BB%D1%83%D0%BA%D0%B0%20%D0%86%D0%B4%D1%83%D0%BD%D0%BD%C2%BB.">Написати в AV Support</a></p></div>
-<div class="card"><h3 class="q">Скільки часу це займе?</h3><p class="a">Три місяці. Щотижня один прямий ефір. До нього додаються лекція від 15 хвилин до пів години й медитація від 10 хвилин до пів години. Ефіри проходять у Zoom і записуються, усі матеріали зберігаються в Telegram. Весь курс проходить російською мовою.</p></div>
-<div class="card"><h3 class="q">Як потрапити на курс?</h3><p class="a">Запис іде через Telegram-бота: натисніть кнопку потрібного тарифу, і бот проведе вас до оплати. На особисте ведення бот попросить коротко розповісти про себе, і Анна Вікторівна відповість особисто. Також доступна оплата частинами: розстрочка на 3 місяці через Приват24 або Монобанк, чи оплата у два платежі через школу, умови погоджуються індивідуально: команда Анни Вікторівни відповість вам у боті протягом 15 хвилин. Старт у неділю, 13 грудня.</p></div>
-<div class="card"><h3 class="q">Чим це відрізняється від інших курсів?</h3><p class="a">Курс зібраний спеціально для езотериків, тонких душ, для тих, хто прокинувся, для тих, у кого є дар або хто його розвиває, а також для тих, хто не знає, як себе позиціонувати. Інші езотерики цього теж не знають, тому навчають лише свого продукту. Програма пропрацьована за цілий рік і випробувана на езотериках індивідуально. Школа AVKoven дорожить репутацією і випускає учнів, які досягають результатів. На навчання приходять із маленькими мріями, а йдуть із великими результатами.</p></div>
-</div>
-</div>
-</div>
-
-<!-- АВТОР -->
-<div class="sec" id="avtor-ua" style="background:#241A2C">
-<div class="in">
-<p class="eyebrow">Автор курсу</p>
-<h2 class="h2">Анна Вікторівна Криворот</h2>
-<p class="p">Езотеричний практик, вчителька, засновниця й авторка школи магії AVKoven.</p>
-<p class="p">Анна Вікторівна розуміє езотериків як ніхто інший, бо сама пройшла шлях від нуля до великих чеків. Консультуючи і проводячи ритуали для клієнтів, вона допомогла їм продати понад сотню будинків і квартир та вивела багатьох людей на новий рівень у заробітку й у легкості.</p>
-<p class="p">Двадцять сім років в езотериці, десять років викладання. Усі ці роки Анна Вікторівна щільно працює в інтернеті: десять років вчиться маркетингу й бізнесу, пройшла понад п'ятдесят курсів, навчалася в бізнес-школі в Лондоні. Вона знає магію зсередини і знає, як влаштований бізнес, тому завжди тримає руку на пульсі, знає, як рухається ринок і як езотерику заробляти.</p>
-<p class="p">76 тисяч підписників у Instagram, 180 тисяч у TikTok, понад тридцять роликів зібрали понад мільйон переглядів. Анна Вікторівна знає, як зі ста переглядів отримати багато учнів, бо перегляди ще не гроші.</p>
-<p class="p">Коли Анна Вікторівна консультувала, запис був на три місяці вперед. Люди чекали своєї черги, бо знали, який результат отримають. Вона давала повноцінний результат, якого люди не отримували в психологів. Вона знає, як побудувати таку чергу, як провести консультацію і як продати продукт, щоб його хотіли купувати.</p>
-<p class="p">Анна Вікторівна навчалася не в одній школі магії. Знання брала в Ковені й знає, як розкрити фінансовий канал завдяки практикам.</p>
-<p class="p">Анна Вікторівна знає, як це: бути в мінусі й бути у великому плюсі. Шлях від нуля до рівня, де знання приносять гроші, вона покаже вам крок за кроком.</p>
-</div>
-</div>
+<!-- ДЛЯ КОГО -->
+<section id="for-ua">
+  <div class="wrap two">
+    <div class="rv">
+      <div class="eyebrow">Для кого</div>
+      <h2>Кому підійде Код Стихій</h2>
+      <ul class="dots">
+        <li>Тим, хто хоче зрозуміти, як влаштовані вони самі та люди навколо.</li>
+        <li>Тим, хто любить науку й природу та хоче зрозуміти, як вони пов'язані з людиною.</li>
+        <li>Тим, хто працює з людьми: психологам, коучам, консультантам, ведучим груп.</li>
+        <li>Тим, хто хоче додати у свою практику новий напрям і новий продукт.</li>
+        <li>Тим, хто тільки починає: курс іде з нуля, і нічого заздалегідь знати не потрібно.</li>
+      </ul>
+    </div>
+    <div class="card rv" style="padding:34px">
+      <h3>Кому не підійде</h3>
+      <p style="margin-bottom:12px">Тим, хто шукає чарівну паличку й не готовий працювати над собою.</p>
+      <p>Релігійним фанатикам: курс про Стихії як систему, а не про віру.</p>
+    </div>
+  </div>
+</section>
 
 <!-- ТАРИФЫ -->
-<div class="sec" id="tarify-ua">
-<div class="in">
-<p class="eyebrow">Тарифи</p>
-<h2 class="h2">Оберіть, як іти</h2>
-<div class="col">
-<div class="card" style="padding:36px">
-<h3 class="q">Група з практиками</h3>
-<p class="price"><span class="old">3990 €</span>1990 €</p>
-<p class="a" style="margin-bottom:24px">Група до 30 осіб. Проходження курсу в групі з практиками. Уроки, медитації та прямі ефіри, усі матеріали в Telegram. Доступ і підтримка шість місяців із моменту оплати. Додатково: інформація, книги та статті.</p>
-<a class="cta" href="https://t.me/avkoven_school_bot?start=klyuchi_praktiki">Записатися до групи</a>
-</div>
-<div class="card" style="padding:36px;border-color:#5B4A2A">
-<h3 class="q">Група з Анною Вікторівною</h3>
-<p class="price"><span class="old">6990 €</span>4990 €</p>
-<p class="a" style="margin-bottom:24px">Група до 10 осіб. Проходження курсу в групі особисто з Анною Вікторівною. Навчання те саме, а Анна Вікторівна додатково робить розбір кожного езотерика в групі. Додатково: книги, статті.<br>А також додаткові ритуали, які сподобаються вашим клієнтам: вони захочуть платити вам великі гроші, а ви зростатимете в доході. Усі ці таємні знання Анна Вікторівна передає на цьому тарифі.</p>
-<a class="cta" href="https://t.me/avkoven_school_bot?start=klyuchi_anna">Записатися до групи</a>
-</div>
-<div class="card" style="padding:36px">
-<h3 class="q">Особисте ведення</h3>
-<p class="price">25 000 €</p>
-<p class="a" style="margin-bottom:24px">Два місця на рік. Три місяці Анна Вікторівна особисто продюсує ваш проєкт і вчить самої професії продюсування. Робота індивідуальна, без групи. Запис лише після особистої співбесіди.</p>
-<a class="cta" href="https://t.me/avkoven_school_bot?start=klyuchi_lichno">Записатися на співбесіду</a>
-</div>
-</div>
-</div>
-</div>
+<section id="plans-ua">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Тарифи</div>
+      <h2>Як приєднатися</h2>
+      <p class="lead narrow" style="margin-bottom:34px">Перша група Коду Стихій стартує 14 грудня.</p>
+    </div>
+    <div class="plans rv">
+      <div class="plan main">
+        <span class="flag">Старт 14 грудня</span>
+        <h3>Код Стихій</h3>
+        <div class="price">350 <small>євро</small></div>
+        <p class="note">12 тижнів навчання, медитації, очищення, практика й готовий продукт.</p>
+        <a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Записатися на Код Стихій</a>
+      </div>
+    </div>
+    <p class="accept rv">Натискаючи кнопку запису, ви приймаєте умови <button class="lnk" type="button" onclick="openOferta()">публічної оферти</button>. Повернення можливе протягом 14 днів з дати оплати.</p>
+  </div>
+</section>
+
+<!-- ВОПРОСЫ -->
+<section id="faq-ua" class="alt">
+  <div class="wrap narrow rv">
+    <div class="eyebrow">Питання та відповіді</div>
+    <h2>Поширені питання</h2>
+    <details class="faq"><summary>Чи потрібно щось знати заздалегідь?</summary><p>Ні. Курс іде з нуля, усе пояснюється по ходу.</p></details>
+    <details class="faq"><summary>Скільки часу це займає?</summary><p>12 тижнів, одна Стихія або пара Стихій на тиждень: лекція, медитації та практика. Увесь курс російською.</p></details>
+    <details class="faq"><summary>Як записатися?</summary><p>Натисніть кнопку запису, і бот допоможе обрати спосіб оплати.</p></details>
+    <details class="faq"><summary>Чим курс відрізняється від інших?</summary><p>Це не переказ книжок. Ви проходите Стихії на собі, а потім отримуєте готовий продукт для консультацій. На навчання йдуть з маленькими мріями, а йдуть з великими результатами.</p></details>
+    <details class="faq"><summary>Чи є повернення?</summary><p>Так, протягом 14 днів з дати оплати, за умовами оферти.</p></details>
+  </div>
+</section>
+
+<!-- АВТОР -->
+<section id="author-ua" class="author">
+  <div class="wrap two" style="align-items:center">
+    <figure class="ph rv" data-img="images/kod-avtor.jpg" style="--c:var(--gold)">
+      <span><b>Автор</b>Фото Анни Вікторівни.</span>
+    </figure>
+    <div class="rv">
+      <div class="eyebrow">Про авторку</div>
+      <h2>Анна Вікторівна Криворот</h2>
+      <p>Засновниця школи AVKoven.</p>
+      <p>10 років викладання. Історик, письменниця, авторка книжки «Як жити, а не виживати». Курс створений за її власною системою.</p>
+    </div>
+  </div>
+</section>
 
 <!-- ФИНАЛ -->
-<div class="sec" id="zapis-ua" style="background:#130F17;text-align:center">
-<div class="in" style="max-width:760px">
-<img src="/images/open-door.jpg" alt="Двері відчинені: ключі Гекати в руці" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin:0 auto 40px">
-<h2 class="h2">Знань у вас достатньо. Час, щоб вони почали працювати на вас</h2>
-<p class="p" style="margin:0 auto 32px">Старт у неділю, 13 грудня.</p>
-<a class="cta" href="#tarify-ua">Записатися на навчання</a>
-</div>
-</div>
+<section class="final">
+  <div class="wrap rv">
+    <div class="fourbar" style="max-width:240px;margin:0 auto 34px;border-radius:99px;overflow:hidden"><i></i><i></i><i></i><i></i></div>
+    <h2>Ваш код уже є, його залишилося прочитати</h2>
+    <p class="lead">Перша група стартує в понеділок, 14 грудня.</p>
+    <div class="btns">
+      <a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Виявити свій Код Стихій</a>
+    </div>
+  </div>
+</section>
 
-<!-- О ШКОЛЕ -->
-<div class="sec" id="shkola-ua" style="padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)">
-<div class="in">
-<p class="eyebrow">Про школу</p>
-<h2 class="h2">AVKoven: школа магії та езотерики</h2>
-<p class="p">Школа езотерики й магії AVKoven заснована Анною Вікторівною Криворот. У школі вивчають руни Старшого Футарка, карти Таро та магію Стихій, ворожіння на рунах і Таро, роботу з езотеричними консультаціями.</p>
-<p class="p">Ключі Гекати створені для езотериків-практиків: Тарологів, Рунологів, Астрологів, Цілителів, ведучих груп і Відьом, які ворожать, консультують, ведуть практику, але не отримують бажаного грошового результату. Анна Вікторівна виводить вас на новий рівень у легкості та повній упевненості в собі. Курс не вчить ворожити. Він виводить езотерика на бажаний фінансовий дохід за умови, що ви виконуєте завдання курсу, і вчить перетворювати наявні знання на стійкий дохід.</p>
-</div>
-</div>
+</main>
+
+<div class="wrap docs"><details id="oferta-ua"><summary>Публічна оферта на надання освітніх послуг</summary><div class="doc doc-oferta"><p>Дата публікації: 09.12.2026</p><h3>1. Загальні положення</h3><p>1.1. Цей документ є публічною пропозицією (офертою) відповідно до статей 633, 641 та 642 Цивільного кодексу України. Виконавець: ФОП Криворот Анна Вікторівна, ІПН 2980021947, email: Avapkoven@gmail.com, далі Виконавець.</p><p>1.2. Акцептом оферти вважається оплата обраної послуги. З моменту оплати договір вважається укладеним на умовах цієї оферти.</p><p>1.3. Замовник підтверджує, що ознайомився з умовами до оплати, і приймає їх повністю.</p><h3>2. Предмет договору</h3><p>2.1. Виконавець надає Замовнику послуги з інших видів освіти: надає доступ до навчання школи AVKoven за курсом «Код Стихій». Склад послуги визначається тарифом, який обрав Замовник. Навчання відбувається в закритому Telegram-каналі. Весь курс проводиться російською мовою, зокрема заняття, лекції та матеріали.</p><p>2.2. Тариф: «Код Стихій» (12 тижнів навчання).</p><p>2.3. Курс «Код Стихій» стартує 14 грудня і триває 12 тижнів. Матеріали зберігаються в закритому каналі Telegram.</p><p>2.4. Матеріали мають інформаційно-освітній характер. Виконавець не обіцяє конкретних життєвих результатів, передбачень, доходів чи змін у долі Замовника. Результат залежить від самого Замовника.</p><h3>3. Вартість, оплата та строк доступу</h3><p>3.1. Вартість тарифу на момент публікації оферти: «Код Стихій» 350 €. Актуальна вартість зазначена на сторінці курсу на момент оплати. Оплата здійснюється способами, запропонованими в Telegram-боті школи на момент оплати.</p><p>3.2. Послуга вважається оплаченою в момент надходження коштів на рахунок Виконавця. Після оплати Замовник повідомляє Виконавцю свій нік у Telegram, і Виконавець додає його до закритого каналу навчання протягом 24 годин.</p><p>3.3. Строк доступу до матеріалів і підтримки становить 6 місяців з дати оплати.</p><h3>4. Авторські права</h3><p>4.1. Усі матеріали AVKoven є об'єктом авторського права Виконавця. Доступ надається лише Замовнику особисто, для його власного навчання.</p><p>4.2. Заборонено копіювати, записувати, поширювати матеріали, передавати доступ третім особам, публікувати їх повністю або частково. У разі порушення Виконавець має право закрити доступ без повернення оплати та захищати свої права в установленому законом порядку.</p><h3>5. Відмова від послуги та повернення</h3><p>5.1. Замовник має право відмовитися від навчання та отримати повернення оплати протягом 14 днів з дати оплати. Для цього потрібно написати Виконавцю на Avapkoven@gmail.com.</p><p>5.2. Якщо Замовник не відмовився протягом 14 днів з дати оплати, оплата поверненню не підлягає.</p><p>5.3. Повернення здійснюється тим самим способом, яким була оплата, протягом 7 робочих днів після заяви.</p><h3>6. Права та обов'язки сторін</h3><p>6.1. Виконавець зобов'язується додати Замовника до каналу вчасно та забезпечити доступ до матеріалів протягом строку, зазначеного в пункті 3.3.</p><p>6.2. Виконавець має право вносити зміни до програми та розкладу, якщо це не погіршує послугу для Замовника, і закрити доступ у разі порушення правил школи або умов оферти.</p><p>6.3. Замовник зобов'язується вказувати вірні дані під час покупки та дотримуватися правил школи.</p><h3>7. Відповідальність і форс-мажор</h3><p>7.1. Сторони звільняються від відповідальності за невиконання зобов'язань за обставин непереборної сили, включно з воєнними діями, перебоями з інтернетом і електропостачанням, збоями платіжних систем і месенджерів.</p><p>7.2. Виконавець не відповідає за технічні збої на стороні Замовника, платіжних сервісів і Telegram.</p><h3>8. Персональні дані</h3><p>8.1. Замовник погоджується на обробку своїх персональних даних (ім'я, нік у Telegram, контактні дані, дані оплати) для виконання договору. Дані не передаються третім особам, окрім платіжних систем і сервісів, необхідних для роботи сайту. Подробиці в політиці конфіденційності на сайті.</p><h3>9. Вирішення спорів</h3><p>9.1. Спори вирішуються шляхом переговорів, претензії приймаються на Avapkoven@gmail.com. Відповідь на претензію протягом 30 днів. Якщо домовитися не вдалося, спір вирішується в суді за законодавством України.</p><h3>10. Строк дії</h3><p>10.1. Оферта діє з моменту публікації й до її відкликання Виконавцем. Чинна редакція завжди розміщена на сайті.</p><h3>11. Дані Виконавця</h3><p>ФОП Криворот Анна Вікторівна, ІПН 2980021947, email: Avapkoven@gmail.com.</p></div></details><div id="privacy-ua"><details><summary>Політика конфіденційності</summary><div class="doc"><p>Дата публікації: 22.11.2026</p><h3>1. Хто обробляє дані</h3><p>1.1. Дані обробляє ФОП Криворот Анна Вікторівна, ІПН 2980021947, школа AVKoven, email: Avapkoven@gmail.com, далі Виконавець.</p><h3>2. Які дані ми збираємо</h3><p>2.1. Ім'я, нік у Telegram, адреса електронної пошти, які ви вказуєте під час покупки або в листуванні з Виконавцем.</p><p>2.2. Дані про оплату: факт оплати, сума, дата. Номер банківської картки Виконавець не отримує і не зберігає, платіж приймає платіжна система WayForPay на своїй захищеній сторінці.</p><p>2.3. Технічні дані сайту: cookie, адреса пристрою, відомості про браузер, якщо на сайті підключена аналітика.</p><h3>3. Для чого ми використовуємо дані</h3><p>3.1. Щоб прийняти оплату, додати вас до закритого каналу навчання, провести заняття, зв'язатися з вами з питань курсу та підтримки.</p><p>3.2. Щоб виконувати вимоги закону, зокрема обліку та звітності ФОП.</p><p>3.3. Щоб покращувати сайт і курс. Розсилки про нові курси та події школи надсилаються лише тим, хто на них погодився, і від них можна відмовитися в будь-який момент.</p><h3>4. Кому ми передаємо дані</h3><p>4.1. Платіжній системі WayForPay для приймання оплати, Telegram і Zoom для проведення навчання, сервісам хостингу й аналітики для роботи сайту. Ці сервіси отримують лише те, що потрібно для їхньої роботи.</p><p>4.2. Дані не продаються і не передаються іншим третім особам, крім випадків, коли цього вимагає закон.</p><h3>5. Скільки зберігаються дані</h3><p>5.1. Поки діє договір і доступ до навчання, а потім стільки, скільки вимагають закон і облік ФОП, після чого дані видаляються.</p><h3>6. Ваші права</h3><p>6.1. Ви маєте право дізнатися, які ваші дані зберігаються, виправити їх, вимагати видалення, відкликати згоду на обробку та відписатися від розсилок. Для цього напишіть на Avapkoven@gmail.com, відповідь прийде протягом 30 днів. Якщо ви перебуваєте в країнах Європейського Союзу, вам також доступні права за європейським регламентом про захист даних (GDPR).</p><h3>7. Cookie</h3><p>7.1. Сайт може використовувати cookie, щоб працювати коректно та рахувати відвідуваність. Їх можна вимкнути в налаштуваннях браузера.</p><h3>8. Зміни</h3><p>8.1. Виконавець може оновлювати цю політику. Чинна редакція завжди розміщена на сайті.</p></div></details></div></div>
+
+<footer>
+  <div class="wrap">
+    <span>AVKoven · Анна Вікторівна Криворот</span>
+    <span><button class="lnk" type="button" onclick="openOferta()">Публічна оферта</button> · <a class="lnk" href="#privacy-ua" onclick="var d=document.querySelector('#privacy-ua details');if(d)d.open=true">Політика конфіденційності</a> · ФОП Криворот Анна Вікторівна, ЄДРПОУ 2980021947</span>
+    <span><a class="lnk" href="https://t.me/avkoven">Telegram-канал</a> · <a class="lnk" href="https://t.me/avsuport">AV Support</a></span>
+  </div>
+</footer>
+
+<div id="stick-ua" class="stick"><a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Виявити свій Код Стихій</a></div>
 
 </div>
 <div class="ru">
-<!-- HERO -->
-<div class="sec hero" style="padding-top:clamp(48px,7vw,88px);padding-bottom:clamp(64px,9vw,120px)"><div class="smk" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
-<div class="in">
-<div class="topbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(48px,8vw,96px)">
-<span style="font-family:'Manrope',sans-serif;font-size:15px;letter-spacing:.16em;color:#E9CF98">AVKoven</span>
-<details class="mnu"><summary>Меню</summary><nav><a href="#pochemu" onclick="this.closest('details').open=false">Почему Геката</a><a href="#programma" onclick="this.closest('details').open=false">Программа</a><a href="#dlya-kogo" onclick="this.closest('details').open=false">Для кого</a><a href="#tarify" onclick="this.closest('details').open=false">Тарифы</a><a href="#voprosy" onclick="this.closest('details').open=false">Вопросы</a><a href="#avtor" onclick="this.closest('details').open=false">Автор</a><a href="#shkola" onclick="this.closest('details').open=false">О школе</a><a href="#oferta" onclick="document.querySelector('#oferta details').open=true;this.closest('details').open=false">Оферта</a></nav></details>
-<a href="#programma" style="font-family:'Manrope',sans-serif;font-size:15px;color:#D8CFD9;text-decoration:none;border-bottom:1px solid #5B4A2A">Ключи</a>
-</div>
-<img src="/images/hekate-keys.jpg" alt="Геката с тремя ключами в раскрытых ладонях" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-bottom:48px">
-<p class="eyebrow">Школа магии AVKoven: продвижение для эзотериков</p>
-<p style="font-family:'Manrope',sans-serif;font-size:clamp(24px,3.2vw,38px);font-weight:700;color:#F6D04D;margin:0 0 6px">Курс:</p>
-<h1 class="hero-h">Ключи Гекаты</h1>
-<p style="font-family:'Manrope',sans-serif;font-size:clamp(19px,2.2vw,24px);line-height:1.55;color:#E4DCE6;margin:0 0 14px;max-width:820px">Вы знаете много, а зарабатываете мало. Три месяца, чтобы открыть дверь, за которой ваши знания превращаются в доход, который вас устраивает.</p>
-<p style="font-family:'Manrope',sans-serif;font-size:18px;line-height:1.6;color:#B9AEBC;margin:0 0 40px;max-width:820px">Без стыда перед началом, без вины за деньги и без страха будущего.</p>
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:32px">
-<a class="cta" href="#zapis">Хочу получить ключи</a>
-<a class="btn2" href="#programma">Смотреть программу</a>
-</div>
-<p style="font-family:'Manrope',sans-serif;font-size:15px;color:#B9AEBC;margin:0">Старт в воскресенье, 13 декабря · 3 месяца обучения в Telegram · прямые эфиры в Zoom</p>
-</div>
+<div class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top-ru">AVKoven</a>
+    <details class="mnu">
+      <summary>Меню</summary>
+      <nav>
+        <a href="#code-ru" onclick="this.closest('details').open=false">Что такое код</a>
+        <a href="#program-ru" onclick="this.closest('details').open=false">Программа</a>
+        <a href="#for-ru" onclick="this.closest('details').open=false">Для кого</a>
+        <a href="#plans-ru" onclick="this.closest('details').open=false">Тарифы</a>
+        <a href="#faq-ru" onclick="this.closest('details').open=false">Вопросы</a>
+        <a href="#author-ru" onclick="this.closest('details').open=false">Автор</a>
+        <a href="#oferta" onclick="openOferta();this.closest('details').open=false;return false">Оферта</a>
+      </nav>
+    </details>
+    <div class="langs"><label for="l-ua" class="sw sw-ua">UA</label><i>/</i><label for="l-ru" class="sw sw-ru">RU</label></div>
+  </div>
 </div>
 
-<!-- МИФ -->
-<div class="sec" id="pochemu" style="background:#130F17">
-<div class="in">
-<p class="eyebrow">Почему Геката</p>
-<h2 class="h2">Она стоит на перекрёстке и держит ключи</h2>
-<p class="p">Гекату рисуют с ключами в руках. Она стоит там, где человек выбирает дорогу, и открывает только ту дверь, к которой он готов.</p>
-<p class="p">У эзотерика та же история. Учёба давно позади, силы хватает, знания настоящие, а дверь к деньгам остаётся запертой. Причина почти никогда не в маркетинге. Замок находится внутри, и подходит к нему только свой ключ.</p>
-<p class="p">Этот курс про три таких ключа.</p>
-<img src="/images/crossroads.jpg" alt="Геката на ночном перекрёстке: три ключа на камне, факелы и тройная луна" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-top:40px">
-</div>
-</div>
+<main id="top-ru">
 
-<!-- ВЫ ДАВНО СОБИРАЕТЕСЬ -->
-<div class="sec">
-<div class="in">
-<p class="eyebrow2">Знакомо?</p>
-<h2 class="h2">Вы давно собираетесь, но пока не получается</h2>
-<ul class="list">
-<li>Назвать цену своей работы и не извиняться за неё.</li>
-<li>Написать пост о том, что вы умеете, и нажать кнопку публикации.</li>
-<li>Взять деньги за консультацию и не почувствовать, что украли.</li>
-<li>Вести блог или группу дольше двух недель, если первый результат не оправдал ожиданий.</li>
-<li>Упаковать то, что вы знаете, в продукт, который продаётся без вас.</li>
-<li>Перестать отдавать бесплатно то, на что ушли годы.</li>
-</ul>
-</div>
-</div>
+<!-- ПЕРВЫЙ ЭКРАН -->
+<section class="hero">
+  <div class="smoke" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap banner-wrap"><figure class="banner"><img src="images/kod-hero.jpg" width="1774" height="887" alt="Код Стихий" fetchpriority="high"></figure></div>
+  <div class="wrap grid">
+    <div>
+      <div class="school">Школа AVKoven</div>
+      <h1 class="sr">Код Стихий</h1>
+      <p class="hq">Почему одно в вашей жизни идёт легко, а другое годами стоит на месте?</p>
+      <p class="lead ha"><b>Там, где идёт легко, вы живёте по-своему.</b> Там, где стоит на месте, вы живёте по чужим схемам: чужим советам, методикам и алгоритмам. У каждого человека своё сочетание Стихий, и то, что работает у других, вам может просто не подходить.</p>
+      <p class="lead ha">Таких сочетаний двенадцать. Ваше называется парной Стихией, и это и есть <b>Код Стихий</b>: он показывает, как у вас устроены деньги, здоровье и отношения и какие алгоритмы подходят именно вам. <b>Какая пара ваша?</b> За 12 недель вы пройдёте очищение, найдёте свой код и получите готовый продукт: с ним вы сможете полноценно консультировать и хорошо зарабатывать на консультациях.</p>
+      <div class="facts">
+        <div><span class="dot e"></span><span class="dot f"></span><span class="dot w"></span><span class="dot a"></span> Старт в понедельник, 14 декабря</div>
+        <div>Онлайн, на русском</div>
+        <div>350 евро</div>
+      </div>
+      <div class="btns">
+        <a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Выявить свой Код Стихий</a>
+        <a class="btn ghost" href="#program-ru">Смотреть программу</a>
+      </div>
+      <p class="small" style="margin:18px 0 0">Узнали себя? Вам сюда.</p>
+    </div>
+  </div>
+</section>
+<div class="fourbar"><i></i><i></i><i></i><i></i></div>
 
-<!-- ЕСЛИ ВЫ -->
-<div class="sec" style="background:#130F17">
-<div class="in">
-<p class="eyebrow2">Узнаёте себя?</p>
-<h2 class="h2">Если вы…</h2>
-<div class="row">
-<div class="card">Прошли много курсов, а доход остаётся на уровне хобби.</div>
-<div class="card">Раньше зарабатывали, потом клиенты ушли, и вы так и не поняли почему.</div>
-<div class="card">Чувствуете, что духовно давно выросли, а финансово остались на прежнем месте.</div>
-<div class="card">Берёте деньги и сразу хотите оправдаться, скинуть цену или добавить бонус.</div>
-<div class="card">Смотрите на коллег, у которых знаний меньше, а клиентов больше, и злитесь на себя.</div>
-<div class="card">Боитесь, что после вашей работы с человеком что-то пойдёт не так и вина ляжет на вас.</div>
-<div class="card">Не знаете, где вас вообще услышат, и тратите силы на все соцсети сразу.</div>
-<div class="card">Копируете других эзотериков, а потом выгораете, потому что говорите не своим голосом.</div>
-</div>
-</div>
-</div>
+<!-- УЗНАВАНИЕ -->
+<section>
+  <div class="wrap two">
+    <div class="rv">
+      <div class="eyebrow">Вы наверняка замечали</div>
+      <h2>Узнаёте себя?</h2>
+      <p class="lead">Если хотя бы два пункта про вас, читайте дальше: дальше про то, как это устроено.</p>
+    </div>
+    <ul class="dots rv">
+      <li>Рядом с одними людьми вы оживаете, а после других нужно приходить в себя.</li>
+      <li>В какой-то сфере всё складывается само, а в другой вы стараетесь, но результат не растёт.</li>
+      <li>Здоровье напоминает о себе в одних и тех же местах, и вы не понимаете, с чем это связано.</li>
+      <li>Одни решения даются легко, а к другим вы возвращаетесь неделями.</li>
+      <li>Вы чувствуете, что у вас есть дар или сильная сторона, но не понимаете, как её применить.</li>
+    </ul>
+  </div>
+</section>
 
-<!-- ДО / ПОСЛЕ -->
-<div class="sec">
-<div class="in">
-<p class="eyebrow">Что изменится</p>
-<h2 class="h2">Как поменяется ваше денежное поведение</h2>
-<img src="/images/money-heli.jpg" alt="Таролог в вертолёте над городом с тремя картами Таро в руке, улыбается" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin:0 0 36px" loading="lazy">
-<div class="ba"><div class="before"><span class="tag">До курса</span>Знаю много, но на вопрос о цене краснею и начинаю объяснять, почему так дорого.</div><div class="after"><span class="tag">После курса</span>Называю цену спокойно и не добавляю, что можно договориться.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курса</span>Получаю оплату и чувствую вину, как будто взяла лишнее.</div><div class="after"><span class="tag">После курса</span>Понимаю, за что именно мне платят, и принимаю деньги без оправданий.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курса</span>Пишу везде понемногу и нигде не расту.</div><div class="after"><span class="tag">После курса</span>Знаю свою площадку и свой способ говорить, и силы идут в одно место.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курса</span>Каждый клиент уходит после одной консультации.</div><div class="after"><span class="tag">После курса</span>Знаю, что предложить человеку дальше, и делаю это без давления.</div></div>
-<div class="ba"><div class="before"><span class="tag">До курса</span>Весь доход держится на том, что я сама работаю каждый день.</div><div class="after"><span class="tag">После курса</span>Часть дохода приходит без моего личного присутствия.</div></div>
-</div>
-</div>
+<!-- ЧТО ТАКОЕ КОД -->
+<section id="code-ru" class="alt">
+  <div class="wrap">
+    <div class="narrow rv">
+      <div class="eyebrow">Что такое Код Стихий</div>
+      <h2>Ваша парная Стихия и есть ваш код</h2>
+      <p class="lead">Наш мир создан четырьмя Стихиями. Философ Эмпедокл назвал их корнями всего сущего, а Карл Юнг, основатель аналитической психологии, описал четыре функции психики, которые соотносят с четырьмя Стихиями: у каждого человека есть ведущая, и когда он опирается на неё, жизнь идёт легко.</p>
+      <p class="lead">Тот, кто понял, как работать со Стихиями, получает успех во всех своих делах: в деньгах, в отношениях, в здоровье и в любом деле, за которое берётся. Код Стихий собирает эти знания в понятную систему. Нажмите на Стихию, чтобы увидеть, за что она отвечает.</p>
+    </div>
+    <div class="etabs-wrap rv">
+      <div class="etabs">
+        <button class="on" data-t="earth">Земля</button>
+        <button data-t="fire">Огонь</button>
+        <button data-t="water">Вода</button>
+        <button data-t="air">Воздух</button>
+      </div>
+      <div class="epanel on" data-t="earth">
+        <p>Здесь и сейчас, род, опора. Структура, на которой стоит ваша жизнь, и программы рода, которые вы несёте с собой.</p>
+        <div class="chips2"><span>Земля и Огонь</span><span>Земля и Вода</span><span>Земля и Воздух</span></div>
+      </div>
+      <div class="epanel" data-t="fire">
+        <p>Энергия, харизма, лидерство. Сила действовать, раскрываться и вести за собой.</p>
+        <div class="chips2"><span>Огонь и Земля</span><span>Огонь и Вода</span><span>Огонь и Воздух</span></div>
+      </div>
+      <div class="epanel" data-t="water">
+        <p>Эмоции, глубина, будущее. Чувства, интуиция и тот поток, который ведёт вас к людям.</p>
+        <div class="chips2"><span>Вода и Земля</span><span>Вода и Огонь</span><span>Вода и Воздух</span></div>
+      </div>
+      <div class="epanel" data-t="air">
+        <p>Слово, мысль, прошлое. То, что вы говорите, думаете и несёте в мир.</p>
+        <div class="chips2"><span>Воздух и Земля</span><span>Воздух и Огонь</span><span>Воздух и Вода</span></div>
+      </div>
+    </div>
+    <div class="narrow rv" style="margin-top:30px">
+      <p>Каждый человек живёт не в одной Стихии, а в сочетании двух. Это и есть его парная Стихия. Таких пар двенадцать, и порядок в паре важен: Земля и Огонь живут иначе, чем Огонь и Земля. В своей паре человек живёт годами. Поэтому её и называют кодом: она задаёт, как у вас устроена жизнь.</p>
+      <p>Когда вы знаете свой код, вам становится понятно:</p>
+    </div>
+    <div class="cards top rv">
+      <div class="card"><h3>Откуда идут деньги</h3><p>Какой путь к доходу вам подходит и в каком темпе вам работать, чтобы доход был устойчивым.</p></div>
+      <div class="card"><h3>Что поддерживает здоровье</h3><p>Какой Стихии вам не хватает, чтобы чувствовать себя хорошо, и что её восполняет.</p></div>
+      <div class="card"><h3>С кем складываются отношения</h3><p>С кем у вас получается легко, а с кем нужны усилия, и почему.</p></div>
+      <div class="card"><h3>Где ваше место</h3><p>Какая работа, какая площадка и какой способ подачи вам подходят.</p></div>
+    </div>
+  </div>
+</section>
 
-<!-- МАНИФЕСТ -->
-<div class="sec manifest">
-<div class="in">
-<p class="eyebrow">Главная мысль курса</p>
-<h2 class="h2">Знания не лечат стыд</h2>
-<p class="p">Вы можете пройти все курсы мира по продвижению, продажам и личному бренду и всё равно не нажать кнопку. Дело не в технике.</p>
-<p class="p">Стыд говорит, что вы ещё недостаточно хороши. Вина шепчет, что брать деньги за духовное нечестно. Страх будущего спрашивает: а если я помогу человеку, а потом с ним что-то случится, и виновной окажусь я. Пока эти три голоса сидят за одним столом с вами, любая воронка, любой пост и любой тариф работают вполсилы или не работают вообще.</p>
-<p class="p">Поэтому курс устроен наоборот, не так, как принято. Он выстроен по методологии, которая подходит именно эзотерикам. Это не очередной курс, где все говорят про успех и ждут, что вы найдёте мотивацию в себе. На курсе Ключи Гекаты вы проработаете эти три голоса: стыд, вину и страх будущего. А продвижение и продажи вы будете строить уже не на ощупь, а с чётким пониманием, как это делать, зачем и кому это нужно, и какой доход у вас будет, когда вы примените то, что получили на обучении.</p>
-<p class="p">Курс подойдёт каждому практику, который не просто хочет результата, а готов для него работать. Методика выстроена так, что результат становится закономерным следствием шагов, которые вы проходите.</p>
-</div>
-</div>
-
-<!-- ПОЗИЦИЯ -->
-<div class="sec" style="background:#F3ECE0"><div class="in"><p class="eyebrow" style="color:#8A6A2A">Наша позиция</p><h2 class="h2" style="color:#1B1420">Эзотерика может кормить</h2><p class="p" style="color:#3A2F42">Эзотерика не обязана быть служением, на которое вы отдаёте себя без остатка. Это профессия и направление, которое может давать человеку достаток и спокойную жизнь: просторный дом, надёжную машину, хорошее образование детям и внукам. Знания не должны делать вас бедным и уставшим.</p><p class="p" style="color:#3A2F42">Вы развиваетесь не только ради себя, а помогая другим людям. Но себя в этой формуле тоже нельзя терять. Эзотерик, который живёт в комфорте, помогает дольше, глубже и спокойнее, чем тот, кто выжимает из себя последнее.</p></div></div>
-
-<!-- ДЛЯ КОГО -->
-<div class="sec" id="dlya-kogo">
-<div class="in">
-<p class="eyebrow">Для кого</p>
-<h2 class="h2">Кому подойдут Ключи Гекаты</h2>
-<img src="/images/audience-park.jpg" alt="Преподавательница проводит занятие на открытом воздухе для группы женщин в парке" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin:0 0 36px" loading="lazy">
-<div class="row">
-<div class="card">Тарологам, Астрологам, Рунологам, Целителям, Расстановщикам, практикам Рейки, Цигун и медитации и ведущим групп, у которых знаний много, а дохода почти нет. Эзотерикам всех направлений.</div>
-<div class="card">Тем, кто раньше зарабатывал на практике, потом столкнулся со спадом после выхода в соцсети и перестал получать деньги и не понимает, что произошло.</div>
-<div class="card">Тем, кто видит, что вышел на другой духовный уровень, а в деньгах до него не дотягивает.</div>
-<div class="card">Тем, кто готов к следующему шагу, к реализации себя в новом финансовом ключе, но не знает, где этот ключ и куда его вставить. Геката, богиня-ключница, помогает именно в этом.</div>
-</div>
-<p class="p" style="margin-top:32px">Курс не подойдёт тем, кто ищет волшебную палочку и не готов работать над собой, а также религиозным фанатикам. Ключ нужно повернуть своей рукой.</p>
-<img src="/images/door-camper.jpg" alt="Таролог записывает видео с раскладом Таро у автодома на берегу моря, рядом мужчина готовит еду" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-top:40px">
-</div>
-</div>
+<!-- КАК УСТРОЕН КУРС -->
+<section>
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Как устроен курс</div>
+      <h2>Как вы найдёте свой код за 12 недель</h2>
+      <p class="lead narrow" style="margin-bottom:30px">Вы не читаете про Стихии, а проходите их на себе. Каждую неделю одна тема, медитации, очищение и осознание.</p>
+    </div>
+    <div class="path rv">
+      <div class="card"><span class="n">ШАГ 1 · НЕДЕЛИ 1 ДО 5</span><h3>Вы знакомитесь со Стихиями</h3><p>Земля, Огонь, Вода и Воздух по очереди. Вы проживаете каждую, очищаете то, что в ней застряло, и узнаёте, как она у вас проявляется.</p></div>
+      <div class="card"><span class="n">ШАГ 2 · НЕДЕЛИ 6 ДО 9</span><h3>Вы находите свой код</h3><p>Двенадцать парных Стихий. К концу девятой недели вы знаете, какая пара ваша и в каком состоянии у вас деньги, здоровье и отношения.</p></div>
+      <div class="card"><span class="n">ШАГ 3 · НЕДЕЛИ 10 ДО 12</span><h3>Вы применяете свой код</h3><p>Мотивация людей, отношения и работа с деньгами по Стихиям. На выходе у вас готовый продукт для полноценных консультаций.</p></div>
+    </div>
+  </div>
+</section>
 
 <!-- ПРОГРАММА -->
-<div class="sec" id="programma" style="background:#130F17">
-<div class="in">
-<p class="eyebrow">Программа</p>
-<h2 class="h2">Три месяца, три ключа</h2>
-<p class="p" style="margin-bottom:40px">Каждый месяц открывает свою дверь. Уроки идут лекциями и отдельно медитациями. На лекции вы увидите корень своей проблемы, явной или глубинной, а после лекции медитация поможет вам с ней справиться. На курсе 12 уроков, а 13-й урок, выпускной. Каждую неделю у нас прямой эфир. Начинаем в воскресенье, 13 декабря. Практика идёт с самого начала: уже во время курса вы делаете первые шаги к заработку, и многие ученики начинают зарабатывать уже во время обучения. Курс построен именно на этом.</p>
+<section id="program-ru" class="alt">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Программа</div>
+      <h2>Неделя за неделей</h2>
+      <p class="lead narrow" style="margin-bottom:26px">Цвет слева подсказывает, какая Стихия ведёт неделю. Выберите Стихию, и останутся только её недели.</p>
+    </div>
+    <div class="chips">
+      <button class="on" data-f="all">Все недели</button>
+      <button data-f="earth"><span class="dot e"></span>Земля</button>
+      <button data-f="fire"><span class="dot f"></span>Огонь</button>
+      <button data-f="water"><span class="dot w"></span>Вода</button>
+      <button data-f="air"><span class="dot a"></span>Воздух</button>
+      <button data-f="pair">Пары</button>
+      <button data-f="use">Практика</button>
+    </div>
+    <div class="weeks">
+      <div class="week" data-g="all intro">
+        <div class="num">Неделя 1<small>Знакомство</small></div>
+        <div><h3>Знакомство со Стихиями</h3><p>В чём сила Стихий. Как Земля, Огонь, Вода и Воздух помогают человеку и как могут калечить его жизнь, если их не понимать.</p></div>
+      </div>
+      <div class="week earth" data-g="all earth">
+        <div class="num">Неделя 2<small>Земля</small></div>
+        <div><h3>Род, память и опора</h3><p>Род, предки, родовые программы. Где в роду что-то не срослось и как это тянется в вашу жизнь. Медитации и очищение.</p>
+          <figure class="ph" data-img="images/kod-zemlya.jpg" style="--c:var(--earth)"><span><b>Земля</b>Чёрный камень, тёмная соль и старый железный ключ на светлом мраморе.</span></figure></div>
+      </div>
+      <div class="week fire" data-g="all fire">
+        <div class="num">Неделя 3<small>Огонь</small></div>
+        <div><h3>Отвага и импульс</h3><p>Когда всё получается, но страшно раскрыться и идти за своими идеями. Много знаешь и не действуешь. Отвага, импульс, очищение, осознание.</p>
+          <figure class="ph" data-img="images/kod-ogon.jpg" style="--c:var(--fire)"><span><b>Огонь</b>Рука над чашей, красное пламя и красная ткань.</span></figure></div>
+      </div>
+      <div class="week water" data-g="all water">
+        <div class="num">Неделя 4<small>Вода</small></div>
+        <div><h3>Возвращение к людям и к потоку</h3><p>Уход в себя и нежелание быть с людьми, хотя без общения нет ни клиентов, ни продаж. Возвращение в поток и к людям. Очищение и медитации.</p>
+          <figure class="ph" data-img="images/kod-voda.jpg" style="--c:var(--water)"><span><b>Вода</b>Прозрачная чаша с голубой водой, в отражении лицо женщины.</span></figure></div>
+      </div>
+      <div class="week air" data-g="all air">
+        <div class="num">Неделя 5<small>Воздух</small></div>
+        <div><h3>Слово, мысль и стыд</h3><p>Стыд, мысли и интуиция, которые человек несёт в мир. Погружение и очищение.</p>
+          <figure class="ph" data-img="images/kod-vozduh.jpg" style="--c:var(--air)"><span><b>Воздух</b>Раскрытая книга, над ней поднимается серый дым.</span></figure></div>
+      </div>
+      <div class="week mix1" data-g="all pair">
+        <div class="num">Неделя 6<small>Парные Стихии</small></div>
+        <div><h3>Земля с Огнём, Водой и Воздухом</h3><p>Что такое парная Стихия и зачем её знать. Ищем свою силу в парах: города, бизнес, деньги, здоровье, отношения.</p></div>
+      </div>
+      <div class="week mix2" data-g="all pair">
+        <div class="num">Неделя 7<small>Парные Стихии</small></div>
+        <div><h3>Огонь с Землёй, Водой и Воздухом</h3><p>Отношения, возможности, здоровье, деньги.</p></div>
+      </div>
+      <div class="week mix3" data-g="all pair">
+        <div class="num">Неделя 8<small>Парные Стихии</small></div>
+        <div><h3>Вода с Землёй, Огнём и Воздухом</h3><p>Отношения, здоровье, возможности.</p></div>
+      </div>
+      <div class="week mix4" data-g="all pair">
+        <div class="num">Неделя 9<small>Ваша пара</small></div>
+        <div><h3>Воздух с Землёй, Огнём и Водой</h3><p>К концу недели вы знаете, какая парная Стихия ваша: в каком состоянии у вас деньги, здоровье и отношения с коллегами и с парой.</p></div>
+      </div>
+      <div class="week" data-g="all use">
+        <div class="num">Неделя 10<small>Люди</small></div>
+        <div><h3>Как мотивировать людей по Стихиям</h3><p>Какой Стихии не хватает человеку для здоровья, как работает мотивация в отношениях и в команде.</p></div>
+      </div>
+      <div class="week" data-g="all use">
+        <div class="num">Неделя 11<small>Отношения</small></div>
+        <div><h3>Отношения по Стихиям</h3><p>Лекция о взаимодействии: какие сочетания Стихий подходят именно вам.</p></div>
+      </div>
+      <div class="week" data-g="all use">
+        <div class="num">Неделя 12<small>Деньги</small></div>
+        <div><h3>Работа и деньги</h3><p>Какие Стихии подходят для выбора соцсетей, онлайна и офлайна, в каком темпе работать, чтобы приходил хороший доход.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<img src="/images/keys.jpg" alt="Три ключа Гекаты с символами луны, пентаграммы и солнца на тёмном бархате" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin-bottom:36px">
-<div class="month">
-<p class="eyebrow">Месяц первый · 4 урока</p>
-<h3 class="mh">Первый ключ: разрешение</h3>
-<p class="lp" style="margin-bottom:22px">Глубокая проработка того, что останавливает на старте. Анна Викторовна знает эту систему изнутри, и на этом курсе эта часть не обходится стороной, в отличие от большинства курсов. Многие недооценивают проработку стыда, вины и страха, а эзотерику её нужно проработать тем более, потому что это человек тонкой душевной организации.</p>
-<div class="lesson"><span class="num">1</span><div><h4 class="lt">Стыд начать</h4><p class="lp">Откуда берётся ощущение, что нужно ещё подучиться и дозреть, и почему оно остаётся с вами, сколько бы курсов вы ни прошли. Именно оно откладывает ваш первый шаг.</p></div></div>
-<div class="lesson"><span class="num">2</span><div><h4 class="lt">Вина за то, что вы берёте деньги</h4><p class="lp">Где в вас живёт убеждение, что за духовное платить нельзя, и чья это установка на самом деле.</p></div></div>
-<div class="lesson"><span class="num">3</span><div><h4 class="lt">Страх будущего</h4><p class="lp">С чем вам придётся проститься, чтобы познакомиться с собой будущим, с богатым эзотериком. Страх потерять себя живёт там, где богатый эзотерик вызывает осуждение. Эту тему мы прорабатываем на уроке.</p></div></div>
-<div class="lesson"><span class="num">4</span><div><h4 class="lt">Живой эфир месяца</h4><p class="lp">Закрепляем всё, что поднялось за три урока, и Анна Викторовна отвечает на все ваши вопросы.</p></div></div>
-<p class="res"><span>Результат.</span> Вы перестаёте тормозить на старте и берёте деньги спокойно.</p>
-</div>
+<!-- ПРОДУКТЫ -->
+<section>
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Что у вас будет в конце</div>
+      <h2>Ваш код и готовый продукт на его основе</h2>
+      <p class="lead narrow" style="margin-bottom:30px">Вы заберёте с курса не конспект, а четыре готовых направления для консультаций. С ними можно вести людей один на один, собирать группы и помогать предпринимателям.</p>
+    </div>
+    <div class="cards top rv">
+      <div class="card"><h3>Диагностика парной Стихии</h3><p>Человек узнаёт свою ведущую Стихию и то, где у него деньги, здоровье и прорыв.</p></div>
+      <div class="card"><h3>Медитации по Стихиям</h3><p>Личные и в группе.</p></div>
+      <div class="card"><h3>Стихии в отношениях</h3><p>Подбор и взаимодействие партнёров.</p></div>
+      <div class="card"><h3>Стихии в работе и деньгах</h3><p>Мотивация людей, выбор площадки и темпа.</p></div>
+    </div>
+    <div class="rv" style="margin-top:44px">
+      <h3 style="font-size:32px;margin-bottom:18px">С кем вы сможете работать</h3>
+    </div>
+    <div class="cards top rv">
+      <div class="card"><h3>Один на один</h3><p>Вы разбираете человека по его парной Стихии: где у него деньги, здоровье и отношения и что именно ему подходит. Это полноценная консультация, на которой можно хорошо зарабатывать.</p></div>
+      <div class="card"><h3>Группы</h3><p>Вы ведёте группы: разбираете участников по Стихиям, проводите медитации и помогаете каждому найти свой код.</p></div>
+      <div class="card"><h3>Предприниматели</h3><p>Вы помогаете тем, кто запутался в бизнесе и кому не хватает энергии для развития: смотрите, какой Стихии им не хватает и как её восполнить.</p></div>
+    </div>
+  </div>
+</section>
 
-<div class="month">
-<p class="eyebrow">Месяц второй · 4 урока</p>
-<h3 class="mh">Второй ключ: голос</h3>
-<p class="lp" style="margin-bottom:22px">Находим, где и каким голосом вам говорить, чтобы к вам шли сами.</p>
-<div class="lesson"><span class="num">1</span><div><h4 class="lt">Ваша Стихия</h4><p class="lp">Определяем, какая из Стихий в вас проявлена сильнее всего, и учимся показывать её так, чтобы людям было легче вам доверять. Один из самых важных уроков курса.</p></div></div>
-<div class="lesson"><span class="num">2</span><div><h4 class="lt">Ваша изюминка</h4><p class="lp">Позиционирование без выгорания и без копирования других. Находим то, чем вы отличаетесь от тысячи эзотериков, и почему за вами интересно следить.</p></div></div>
-<div class="lesson"><span class="num">3</span><div><h4 class="lt">Ваша площадка</h4><p class="lp">Выясняем, какая соцсеть подходит вашему темпераменту и принесёт больше всего результата, а какие станут вспомогательными. Где вы звучите легко и можете держать темп годами, а не месяц.</p></div></div>
-<div class="lesson"><span class="num">4</span><div><h4 class="lt">Разбор онлайн: чего не хватает именно вам</h4><p class="lp">Живая встреча, где Анна Викторовна смотрит на вашу ситуацию и помогает увидеть ваши сильные стороны и то, что усилит вас в десять раз: то, что у вас уже есть и на что вы раньше не обращали внимания. Здесь же Анна Викторовна передаёт знания так, как они передаются от учителя к ученику.</p></div></div>
-<p class="res"><span>Результат.</span> Вы знаете свою площадку, свою Стихию, свою изюминку и говорите своим голосом.</p>
-</div>
+<!-- ПОЗИЦИЯ -->
+<section class="alt">
+  <div class="wrap narrow rv">
+    <div class="position">
+      <div class="eyebrow">Наша позиция</div>
+      <h2>Знания должны кормить</h2>
+      <p>Знания о Стихиях не обязаны быть служением, на которое вы отдаёте себя без остатка. Это профессия и направление, которое может давать человеку достаток и спокойную жизнь. Знания не должны делать вас бедным и уставшим.</p>
+      <p>Вы развиваетесь не только ради себя, а помогая другим людям. Но себя в этой формуле тоже нельзя терять. Консультант, который живёт в комфорте, помогает дольше, глубже и спокойнее, чем тот, кто выжимает из себя последнее.</p>
+    </div>
+  </div>
+</section>
 
-<div class="month">
-<p class="eyebrow">Месяц третий · 4 урока</p>
-<h3 class="mh">Третий ключ: деньги</h3>
-<p class="lp" style="margin-bottom:22px">На третьем месяце вы монетизируете всё, что получили: знания, проработанные блоки и установки. Переводим их в доход, который не зависит от вашего ежедневного присутствия.</p>
-<div class="lesson"><span class="num">1</span><div><h4 class="lt">Боль клиента</h4><p class="lp">Как выяснить, с чем человек приходит на самом деле, и выстроить работу так, чтобы он хотел учиться у вас снова и снова, а ваши курсы и консультации рекомендовали другим. Здесь Анна Викторовна делится тем, чему сама училась десять лет: SMM, маркетингу, ведению групп и личным консультациям.</p></div></div>
-<div class="lesson"><span class="num">2</span><div><h4 class="lt">Видео и монетизация без ежедневного марафона</h4><p class="lp">Как не заставлять себя снимать постоянно. Деньги приходят через автоматизацию, которую можно собрать в одиночку, без команды. Вы научитесь привлекать помощников, которые стоят небольших денег, но работают на все сто процентов.</p></div></div>
-<div class="lesson"><span class="num">3</span><div><h4 class="lt">Допродажа и лёгкие деньги</h4><p class="lp">Допродажа: это следующее предложение человеку, который уже у вас купил. Учимся упаковывать небольшое знание в продукт и продавать его без вашего личного участия. На таком продукте можно делать около 2000 евро в месяц в лёгкости.</p></div></div>
-<div class="lesson"><span class="num">4</span><div><h4 class="lt">Состояние Богатой Суки</h4><p class="lp">Итоговая проработка: находим свои страхи будущего и прощаемся с прошлым, которое держит вас на прежнем уровне дохода. Выход на большие деньги. Строим планы на недвижимость, землю, машины и обучение детей и внуков. Когда вы проработаете себя до этого уровня, такие покупки перестают быть мечтой и становятся задачей.</p></div></div>
-<p class="res"><span>Результат.</span> У вас есть система, которая приводит клиентов, продаёт и растёт без изнурения.</p>
-</div>
-
-<div class="month" style="border-color:#5B4A2A">
-<p class="eyebrow">Урок 13</p>
-<h3 class="mh">Выпускной</h3>
-<p class="lp">Заключительный эфир после третьего месяца: подводим итоги и смотрим, что вы получили за эти три месяца.</p>
-</div>
-</div>
-</div>
-
-<!-- ВОЗРАЖЕНИЯ -->
-<div class="sec" id="voprosy">
-<div class="in">
-<h2 class="h2">Вопросы об обучении</h2>
-<div style="display:flex;flex-direction:column;gap:18px">
-<div class="card"><h3 class="q">А если у меня пока нет продукта, но я знаю, что во мне есть сила?</h3><p class="a">Для этого в школе AVKoven есть другой курс, Яблоки Идунн. Он учит работе с чакрами, выявлению магической силы, пониманию себя и того, что вы можете дать этому миру. На выходе у вас готовый продукт, на котором можно консультировать и зарабатывать. Напишите в службу поддержки, и подскажем, с чего начать.</p><p style="margin:16px 0 0"><a class="supbtn" href="https://t.me/avsuport?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%AF%20%D1%87%D1%83%D0%B2%D1%81%D1%82%D0%B2%D1%83%D1%8E%2C%20%D1%87%D1%82%D0%BE%20%D0%B2%D0%BE%20%D0%BC%D0%BD%D0%B5%20%D0%B5%D1%81%D1%82%D1%8C%20%D1%81%D0%B8%D0%BB%D0%B0%2C%20%D0%BD%D0%BE%20%D1%83%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%BF%D0%BE%D0%BA%D0%B0%20%D0%BD%D0%B5%D1%82%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B0.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%20%D0%BE%20%D0%BA%D1%83%D1%80%D1%81%D0%B5%20%C2%AB%D0%AF%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%20%D0%98%D0%B4%D1%83%D0%BD%D0%BD%C2%BB.">Написать в AV Support</a></p></div>
-<div class="card"><h3 class="q">Сколько времени это займёт?</h3><p class="a">Три месяца. Каждую неделю один прямой эфир. К нему прилагаются лекция от 15 минут до получаса и медитация от 10 минут до получаса. Эфиры проходят в Zoom и записываются, все материалы сохраняются в Telegram. Весь курс проходит на русском языке.</p></div>
-<div class="card"><h3 class="q">Как попасть на курс?</h3><p class="a">Запись идёт через Telegram-бота: нажмите кнопку нужного тарифа, и бот проведёт вас к оплате. На личное ведение бот попросит коротко рассказать о себе, и Анна Викторовна ответит лично. Также доступна оплата частями: рассрочка на 3 месяца через Приват24 или Монобанк, либо оплата в два платежа через школу, условия согласовываются индивидуально: команда Анны Викторовны ответит вам в боте в течение 15 минут. Старт в воскресенье, 13 декабря.</p></div>
-<div class="card"><h3 class="q">Чем это отличается от других курсов?</h3><p class="a">Курс собран специально для эзотериков, тонких душ, для проснувшихся, для тех, у кого есть дар или кто его развивает, а также для тех, кто не знает, как себя позиционировать. Другие эзотерики этого тоже не знают, поэтому они обучают только своему продукту. Программа проработана за целый год и испытана на эзотериках индивидуально. Школа AVKoven дорожит репутацией и выпускает учеников, которые добиваются результатов. На обучение приходят с маленькими мечтами, а уходят с большими результатами.</p></div>
-</div>
-</div>
-</div>
-
-<!-- АВТОР -->
-<div class="sec" id="avtor" style="background:#241A2C">
-<div class="in">
-<p class="eyebrow">Автор курса</p>
-<h2 class="h2">Анна Викторовна Криворот</h2>
-<p class="p">Практикующий эзотерик, учитель, основательница и автор школы магии AVKoven.</p>
-<p class="p">Анна Викторовна понимает эзотериков как никто другой, потому что сама прошла путь от нуля до больших чеков. Консультируя и проводя ритуалы для клиентов, она помогла им продать больше сотни домов и квартир и вывела многих людей на новый уровень в заработке и в лёгкости.</p>
-<p class="p">Двадцать семь лет в эзотерике, десять лет преподавания. Все эти годы Анна Викторовна плотно работает в интернете: десять лет учится маркетингу и бизнесу, прошла больше пятидесяти курсов, училась в бизнес-школе в Лондоне. Она знает магию изнутри и знает, как устроен бизнес, поэтому всегда держит руку на пульсе, знает, как движется рынок и как эзотерику зарабатывать.</p>
-<p class="p">76 тысяч подписчиков в Instagram, 180 тысяч в TikTok, больше тридцати роликов набрали свыше миллиона просмотров. Анна Викторовна знает, как из ста просмотров получить много учеников, потому что просмотры ещё не деньги.</p>
-<p class="p">Когда Анна Викторовна консультировала, запись была на три месяца вперёд. Люди ждали своей очереди, потому что знали, какой результат получат. Она давала полноценный результат, которого люди не получали у психологов. Она знает, как построить такую очередь, как провести консультацию и как продать продукт, чтобы его хотели покупать.</p>
-<p class="p">Анна Викторовна училась не в одной школе магии. Знания брала в Ковене и знает, как раскрыть финансовый канал благодаря практикам.</p>
-<p class="p">Анна Викторовна знает, каково это: быть в минусе и быть в большом плюсе. Путь от нуля до уровня, где знания приносят деньги, она покажет вам шаг за шагом.</p>
-</div>
-</div>
+<!-- ДЛЯ КОГО -->
+<section id="for-ru">
+  <div class="wrap two">
+    <div class="rv">
+      <div class="eyebrow">Для кого</div>
+      <h2>Кому подойдёт Код Стихий</h2>
+      <ul class="dots">
+        <li>Тем, кто хочет понять, как устроены они сами и люди вокруг.</li>
+        <li>Тем, кто любит науку и природу и хочет понять, как они связаны с человеком.</li>
+        <li>Тем, кто работает с людьми: психологам, коучам, консультантам, ведущим групп.</li>
+        <li>Тем, кто хочет добавить в свою практику новое направление и новый продукт.</li>
+        <li>Тем, кто только начинает: курс идёт с нуля, и ничего заранее знать не нужно.</li>
+      </ul>
+    </div>
+    <div class="card rv" style="padding:34px">
+      <h3>Кому не подойдёт</h3>
+      <p style="margin-bottom:12px">Тем, кто ищет волшебную палочку и не готов работать над собой.</p>
+      <p>Религиозным фанатикам: курс про Стихии как систему, а не про веру.</p>
+    </div>
+  </div>
+</section>
 
 <!-- ТАРИФЫ -->
-<div class="sec" id="tarify">
-<div class="in">
-<p class="eyebrow">Тарифы</p>
-<h2 class="h2">Выберите, как идти</h2>
-<div class="col">
-<div class="card" style="padding:36px">
-<h3 class="q">Группа с практиками</h3>
-<p class="price"><span class="old">3990 €</span>1990 €</p>
-<p class="a" style="margin-bottom:24px">Группа до 30 человек. Прохождение курса в группе с практиками. Уроки, медитации и прямые эфиры, все материалы в Telegram. Доступ и поддержка шесть месяцев с момента оплаты. Дополнительно: информация, книги и статьи.</p>
-<a class="cta" href="https://t.me/avkoven_school_bot?start=klyuchi_praktiki">Записаться в группу</a>
-</div>
-<div class="card" style="padding:36px;border-color:#5B4A2A">
-<h3 class="q">Группа с Анной Викторовной</h3>
-<p class="price"><span class="old">6990 €</span>4990 €</p>
-<p class="a" style="margin-bottom:24px">Группа до 10 человек. Прохождение курса в группе лично с Анной Викторовной. Обучение то же самое, а Анна Викторовна дополнительно делает разбор каждого эзотерика в группе. Дополнительно: книги, статьи.<br>А также дополнительные ритуалы, которые понравятся вашим клиентам: они захотят платить вам большие деньги, а вы будете расти в доходе. Все эти тайные знания Анна Викторовна передаёт на этом тарифе.</p>
-<a class="cta" href="https://t.me/avkoven_school_bot?start=klyuchi_anna">Записаться в группу</a>
-</div>
-<div class="card" style="padding:36px">
-<h3 class="q">Личное ведение</h3>
-<p class="price">25 000 €</p>
-<p class="a" style="margin-bottom:24px">Два места в год. Три месяца Анна Викторовна лично продюсирует ваш проект и учит самой профессии продюсирования. Работа индивидуальная, без группы. Запись только после личного собеседования.</p>
-<a class="cta" href="https://t.me/avkoven_school_bot?start=klyuchi_lichno">Записаться на собеседование</a>
-</div>
-</div>
-</div>
-</div>
+<section id="plans-ru">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Тарифы</div>
+      <h2>Как присоединиться</h2>
+      <p class="lead narrow" style="margin-bottom:34px">Первая группа Кода Стихий стартует 14 декабря.</p>
+    </div>
+    <div class="plans rv">
+      <div class="plan main">
+        <span class="flag">Старт 14 декабря</span>
+        <h3>Код Стихий</h3>
+        <div class="price">350 <small>евро</small></div>
+        <p class="note">12 недель обучения, медитации, очищение, практика и готовый продукт.</p>
+        <a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Записаться на Код Стихий</a>
+      </div>
+    </div>
+    <p class="accept rv">Нажимая кнопку записи, вы принимаете условия <button class="lnk" type="button" onclick="openOferta()">публичной оферты</button>. Возврат возможен в течение 14 дней с даты оплаты.</p>
+  </div>
+</section>
+
+<!-- ВОПРОСЫ -->
+<section id="faq-ru" class="alt">
+  <div class="wrap narrow rv">
+    <div class="eyebrow">Вопросы и ответы</div>
+    <h2>Частые вопросы</h2>
+    <details class="faq"><summary>Нужно ли что-то знать заранее?</summary><p>Нет. Курс идёт с нуля, всё объясняется по ходу.</p></details>
+    <details class="faq"><summary>Сколько времени это занимает?</summary><p>12 недель, одна Стихия или пара Стихий в неделю: лекция, медитации и практика. Весь курс на русском.</p></details>
+    <details class="faq"><summary>Как записаться?</summary><p>Нажмите кнопку записи, и бот поможет выбрать способ оплаты.</p></details>
+    <details class="faq"><summary>Чем курс отличается от других?</summary><p>Это не пересказ книг. Вы проходите Стихии на себе, а потом получаете готовый продукт для консультаций. На обучение идут с маленькими мечтами, а уходят с большими результатами.</p></details>
+    <details class="faq"><summary>Есть ли возврат?</summary><p>Да, в течение 14 дней с даты оплаты, по условиям оферты.</p></details>
+  </div>
+</section>
+
+<!-- АВТОР -->
+<section id="author-ru" class="author">
+  <div class="wrap two" style="align-items:center">
+    <figure class="ph rv" data-img="images/kod-avtor.jpg" style="--c:var(--gold)">
+      <span><b>Автор</b>Фото Анны Викторовны.</span>
+    </figure>
+    <div class="rv">
+      <div class="eyebrow">Об авторе</div>
+      <h2>Анна Викторовна Криворот</h2>
+      <p>Основатель школы AVKoven.</p>
+      <p>10 лет преподавания. Историк, писатель, автор книги «Как жить, а не выживать». Курс создан по её собственной системе.</p>
+    </div>
+  </div>
+</section>
 
 <!-- ФИНАЛ -->
-<div class="sec" id="zapis" style="background:#130F17;text-align:center">
-<div class="in" style="max-width:760px">
-<img src="/images/open-door.jpg" alt="Дверь открыта: ключи Гекаты в руке" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;border:1px solid #2E2433;margin:0 auto 40px">
-<h2 class="h2">Знаний у вас достаточно. Пора, чтобы они начали работать на вас</h2>
-<p class="p" style="margin:0 auto 32px">Старт в воскресенье, 13 декабря.</p>
-<a class="cta" href="#tarify">Записаться на обучение</a>
+<section class="final">
+  <div class="wrap rv">
+    <div class="fourbar" style="max-width:240px;margin:0 auto 34px;border-radius:99px;overflow:hidden"><i></i><i></i><i></i><i></i></div>
+    <h2>Ваш код уже есть, его осталось прочитать</h2>
+    <p class="lead">Первая группа стартует в понедельник, 14 декабря.</p>
+    <div class="btns">
+      <a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Выявить свой Код Стихий</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="wrap docs"><details id="oferta-ru"><summary>Публичная оферта (текст на украинском языке)</summary><div class="doc doc-oferta"><p>Дата публікації: 09.12.2026</p><h3>1. Загальні положення</h3><p>1.1. Цей документ є публічною пропозицією (офертою) відповідно до статей 633, 641 та 642 Цивільного кодексу України. Виконавець: ФОП Криворот Анна Вікторівна, ІПН 2980021947, email: Avapkoven@gmail.com, далі Виконавець.</p><p>1.2. Акцептом оферти вважається оплата обраної послуги. З моменту оплати договір вважається укладеним на умовах цієї оферти.</p><p>1.3. Замовник підтверджує, що ознайомився з умовами до оплати, і приймає їх повністю.</p><h3>2. Предмет договору</h3><p>2.1. Виконавець надає Замовнику послуги з інших видів освіти: надає доступ до навчання школи AVKoven за курсом «Код Стихій». Склад послуги визначається тарифом, який обрав Замовник. Навчання відбувається в закритому Telegram-каналі. Весь курс проводиться російською мовою, зокрема заняття, лекції та матеріали.</p><p>2.2. Тариф: «Код Стихій» (12 тижнів навчання).</p><p>2.3. Курс «Код Стихій» стартує 14 грудня і триває 12 тижнів. Матеріали зберігаються в закритому каналі Telegram.</p><p>2.4. Матеріали мають інформаційно-освітній характер. Виконавець не обіцяє конкретних життєвих результатів, передбачень, доходів чи змін у долі Замовника. Результат залежить від самого Замовника.</p><h3>3. Вартість, оплата та строк доступу</h3><p>3.1. Вартість тарифу на момент публікації оферти: «Код Стихій» 350 €. Актуальна вартість зазначена на сторінці курсу на момент оплати. Оплата здійснюється способами, запропонованими в Telegram-боті школи на момент оплати.</p><p>3.2. Послуга вважається оплаченою в момент надходження коштів на рахунок Виконавця. Після оплати Замовник повідомляє Виконавцю свій нік у Telegram, і Виконавець додає його до закритого каналу навчання протягом 24 годин.</p><p>3.3. Строк доступу до матеріалів і підтримки становить 6 місяців з дати оплати.</p><h3>4. Авторські права</h3><p>4.1. Усі матеріали AVKoven є об'єктом авторського права Виконавця. Доступ надається лише Замовнику особисто, для його власного навчання.</p><p>4.2. Заборонено копіювати, записувати, поширювати матеріали, передавати доступ третім особам, публікувати їх повністю або частково. У разі порушення Виконавець має право закрити доступ без повернення оплати та захищати свої права в установленому законом порядку.</p><h3>5. Відмова від послуги та повернення</h3><p>5.1. Замовник має право відмовитися від навчання та отримати повернення оплати протягом 14 днів з дати оплати. Для цього потрібно написати Виконавцю на Avapkoven@gmail.com.</p><p>5.2. Якщо Замовник не відмовився протягом 14 днів з дати оплати, оплата поверненню не підлягає.</p><p>5.3. Повернення здійснюється тим самим способом, яким була оплата, протягом 7 робочих днів після заяви.</p><h3>6. Права та обов'язки сторін</h3><p>6.1. Виконавець зобов'язується додати Замовника до каналу вчасно та забезпечити доступ до матеріалів протягом строку, зазначеного в пункті 3.3.</p><p>6.2. Виконавець має право вносити зміни до програми та розкладу, якщо це не погіршує послугу для Замовника, і закрити доступ у разі порушення правил школи або умов оферти.</p><p>6.3. Замовник зобов'язується вказувати вірні дані під час покупки та дотримуватися правил школи.</p><h3>7. Відповідальність і форс-мажор</h3><p>7.1. Сторони звільняються від відповідальності за невиконання зобов'язань за обставин непереборної сили, включно з воєнними діями, перебоями з інтернетом і електропостачанням, збоями платіжних систем і месенджерів.</p><p>7.2. Виконавець не відповідає за технічні збої на стороні Замовника, платіжних сервісів і Telegram.</p><h3>8. Персональні дані</h3><p>8.1. Замовник погоджується на обробку своїх персональних даних (ім'я, нік у Telegram, контактні дані, дані оплати) для виконання договору. Дані не передаються третім особам, окрім платіжних систем і сервісів, необхідних для роботи сайту. Подробиці в політиці конфіденційності на сайті.</p><h3>9. Вирішення спорів</h3><p>9.1. Спори вирішуються шляхом переговорів, претензії приймаються на Avapkoven@gmail.com. Відповідь на претензію протягом 30 днів. Якщо домовитися не вдалося, спір вирішується в суді за законодавством України.</p><h3>10. Строк дії</h3><p>10.1. Оферта діє з моменту публікації й до її відкликання Виконавцем. Чинна редакція завжди розміщена на сайті.</p><h3>11. Дані Виконавця</h3><p>ФОП Криворот Анна Вікторівна, ІПН 2980021947, email: Avapkoven@gmail.com.</p></div></details><div id="privacy-ru"><details><summary>Политика конфиденциальности</summary><div class="doc"><p>Дата публикации: 22.11.2026</p><h3>1. Кто обрабатывает данные</h3><p>1.1. Данные обрабатывает ФОП Криворот Анна Викторовна, ИНН 2980021947, школа AVKoven, email: Avapkoven@gmail.com, далее Исполнитель.</p><h3>2. Какие данные мы собираем</h3><p>2.1. Имя, ник в Telegram, адрес электронной почты, которые вы указываете при покупке или в переписке с Исполнителем.</p><p>2.2. Данные об оплате: факт оплаты, сумма, дата. Номер банковской карты Исполнитель не получает и не хранит, платёж принимает платёжная система WayForPay на своей защищённой странице.</p><p>2.3. Технические данные сайта: cookie, адрес устройства, сведения о браузере, если на сайте подключена аналитика.</p><h3>3. Для чего мы используем данные</h3><p>3.1. Чтобы принять оплату, добавить вас в закрытый канал обучения, провести занятия, связаться с вами по вопросам курса и поддержки.</p><p>3.2. Чтобы выполнять требования закона, в том числе учёта и отчётности ФОП.</p><p>3.3. Чтобы улучшать сайт и курс. Рассылки о новых курсах и событиях школы отправляются только тем, кто на них согласился, и от них можно отказаться в любой момент.</p><h3>4. Кому мы передаём данные</h3><p>4.1. Платёжной системе WayForPay для приёма оплаты, Telegram и Zoom для проведения обучения, сервисам хостинга и аналитики для работы сайта. Эти сервисы получают только то, что нужно для их работы.</p><p>4.2. Данные не продаются и не передаются другим третьим лицам, кроме случаев, когда этого требует закон.</p><h3>5. Сколько хранятся данные</h3><p>5.1. Пока действует договор и доступ к обучению, а затем столько, сколько требуют закон и учёт ФОП, после чего данные удаляются.</p><h3>6. Ваши права</h3><p>6.1. Вы вправе узнать, какие ваши данные хранятся, исправить их, потребовать удаления, отозвать согласие на обработку и отписаться от рассылок. Для этого напишите на Avapkoven@gmail.com, ответ придёт в течение 30 дней. Если вы находитесь в странах Европейского союза, вам также доступны права по европейскому регламенту о защите данных (GDPR).</p><h3>7. Cookie</h3><p>7.1. Сайт может использовать cookie, чтобы работать корректно и считать посещаемость. Их можно отключить в настройках браузера.</p><h3>8. Изменения</h3><p>8.1. Исполнитель может обновлять эту политику. Действующая редакция всегда размещена на сайте.</p></div></details></div></div>
+
+<footer>
+  <div class="wrap">
+    <span>AVKoven · Анна Викторовна Криворот</span>
+    <span><button class="lnk" type="button" onclick="openOferta()">Публичная оферта (на украинском)</button> · <a class="lnk" href="#privacy-ru" onclick="var d=document.querySelector('#privacy-ru details');if(d)d.open=true">Политика конфиденциальности</a> · ФОП Криворот Анна Викторовна, ЕГРПОУ 2980021947</span>
+    <span><a class="lnk" href="https://t.me/avkoven">Telegram-канал</a> · <a class="lnk" href="https://t.me/avsuport">AV Support</a></span>
+  </div>
+</footer>
+
+<div id="stick-ru" class="stick"><a class="btn gold" href="https://t.me/avkoven_school_bot?start=kod_stihiy" data-go="kod">Выявить свой Код Стихий</a></div>
+
 </div>
 </div>
 
-<!-- О ШКОЛЕ -->
-<div class="sec" id="shkola" style="padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)">
-<div class="in">
-<p class="eyebrow">О школе</p>
-<h2 class="h2">AVKoven: школа магии и эзотерики</h2>
-<p class="p">Школа эзотерики и магии AVKoven основана Анной Викторовной Криворот. В школе изучают руны Старшего Футарка, карты Таро и магию Стихий, гадание на рунах и Таро, работу с эзотерическими консультациями.</p>
-<p class="p">Ключи Гекаты созданы для практикующих эзотериков: Тарологов, Рунологов, Астрологов, Целителей, ведущих групп и Ведьм, которые гадают, консультируют, ведут практику, но не получают желаемого денежного результата. Анна Викторовна выводит вас на новый уровень в лёгкости и полной уверенности в себе. Курс не учит гадать. Он выводит эзотерика на желаемый финансовый доход при условии, что вы выполняете задания курса, и учит превращать уже имеющиеся знания в устойчивый доход.</p>
-</div>
-</div>
+<button id="totop" type="button" aria-label="Наверх / Нагору" onclick="window.scrollTo({top:0,behavior:'smooth'})">&uarr;</button>
 
+<div id="omodal" onclick="if(event.target===this)closeOferta()">
+  <div class="box">
+    <div class="hd"><span id="omodal-title"></span><button class="x" type="button" onclick="closeOferta()" aria-label="Close">&times;</button></div>
+    <div class="bd" id="omodal-body"></div>
+  </div>
 </div>
+<script>
 
-<div id="oferta" style="padding:40px clamp(20px,5vw,64px);border-top:1px solid #2E2433"><div class="in"><details><summary style="cursor:pointer;font-family:'Manrope',sans-serif;font-size:20px;color:#E8C77E"><span class="ua">Публічна оферта на надання освітніх послуг</span><span class="ru">Публичная оферта (текст на украинском языке)</span></summary><div style="margin-top:20px;font-family:'Manrope',sans-serif;color:#D8CFD9"><p class="p" style="font-size:15px">Дата публікації: 22.11.2026</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">1. Загальні положення</h3><p class="p" style="font-size:16px;margin:0 0 12px">1.1. Цей документ є публічною пропозицією (офертою) відповідно до статей 633, 641 та 642 Цивільного кодексу України. Виконавець: ФОП Криворот Анна Вікторівна, ІПН 2980021947, email: Avapkoven@gmail.com, далі Виконавець.</p><p class="p" style="font-size:16px;margin:0 0 12px">1.2. Акцептом оферти вважається оплата обраної послуги на сайті. З моменту оплати договір вважається укладеним на умовах цієї оферти.</p><p class="p" style="font-size:16px;margin:0 0 12px">1.3. Замовник підтверджує, що ознайомився з умовами до оплати, і приймає їх повністю.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">2. Предмет договору</h3><p class="p" style="font-size:16px;margin:0 0 12px">2.1. Виконавець надає Замовнику послуги з інших видів освіти: надає доступ до навчання школи AVKoven за курсом «Ключі Гекати». Склад послуги визначається тарифом, який обрав Замовник. Навчання відбувається в закритому Telegram-каналі. Весь курс проводиться російською мовою, зокрема ефіри, лекції та матеріали.</p><p class="p" style="font-size:16px;margin:0 0 12px">2.2. Тарифи курсу: «Група з практиками» (група до 30 осіб), «Група з Анною Вікторівною» (група до 10 осіб, з індивідуальним розбором кожного езотерика), «Особисте ведення» (індивідуальна робота, 2 людини на рік).</p><p class="p" style="font-size:16px;margin:0 0 12px">2.3. Курс стартує 13 грудня і триває 3 місяці. Щотижневі ефіри проходять у Zoom із записом, усі матеріали зберігаються в Telegram.</p><p class="p" style="font-size:16px;margin:0 0 12px">2.4. Матеріали мають інформаційно-освітній характер. Виконавець не обіцяє конкретних життєвих результатів, передбачень, доходів чи змін у долі Замовника. Результат залежить від самого Замовника.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">3. Вартість, оплата та строк доступу</h3><p class="p" style="font-size:16px;margin:0 0 12px">3.1. Вартість тарифів на момент публікації оферти: «Група з практиками» 1990 €, «Група з Анною Вікторівною» 4990 €, «Особисте ведення» 25 000 €. Актуальна вартість зазначена на сторінці курсу на момент оплати. Оплата здійснюється через платіжну систему WayForPay, підключену на сайті, у валюті, зазначеній на сторінці.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.2. Тариф «Особисте ведення» оплачується лише після попередньої співбесіди з Виконавцем і письмового погодження участі. Оплата без погодження не створює зобов'язання надати цей тариф, і Виконавець повертає таку оплату повністю.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.3. Послуга вважається оплаченою в момент надходження коштів на рахунок Виконавця. Після оплати Замовник повідомляє Виконавцю свій нік у Telegram, і Виконавець додає його до закритого каналу навчання протягом 24 годин.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.4. Строк доступу до матеріалів і підтримки становить 6 місяців з дати оплати.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.5. Оплата частинами. Замовник може оплатити навчання частинами: через розстрочку на 3 місяці за допомогою сервісів Приват24 або Монобанку, або через Виконавця у два платежі. Умови оплати у два платежі (суми та строки) Замовник погоджує з Виконавцем у службі підтримки AV Support до першої оплати.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">4. Авторські права</h3><p class="p" style="font-size:16px;margin:0 0 12px">4.1. Усі матеріали AVKoven є об'єктом авторського права Виконавця. Доступ надається лише Замовнику особисто, для його власного навчання.</p><p class="p" style="font-size:16px;margin:0 0 12px">4.2. Заборонено копіювати, записувати, поширювати матеріали, передавати доступ третім особам, публікувати їх повністю або частково. У разі порушення Виконавець має право закрити доступ без повернення оплати та захищати свої права в установленому законом порядку.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">5. Відмова від послуги та повернення</h3><p class="p" style="font-size:16px;margin:0 0 12px">5.1. Замовник має право відмовитися від навчання та отримати повернення оплати протягом 14 днів з дати оплати. Для цього потрібно написати Виконавцю на Avapkoven@gmail.com.</p><p class="p" style="font-size:16px;margin:0 0 12px">5.2. Якщо Замовник не відмовився протягом 14 днів з дати оплати, оплата поверненню не підлягає.</p><p class="p" style="font-size:16px;margin:0 0 12px">5.3. Повернення здійснюється тим самим способом, яким була оплата, протягом 7 робочих днів після заяви.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">6. Права та обов'язки сторін</h3><p class="p" style="font-size:16px;margin:0 0 12px">6.1. Виконавець зобов'язується додати Замовника до каналу вчасно та забезпечити доступ до матеріалів протягом строку, зазначеного в пункті 3.4.</p><p class="p" style="font-size:16px;margin:0 0 12px">6.2. Виконавець має право вносити зміни до програми та розкладу, якщо це не погіршує послугу для Замовника, і закрити доступ у разі порушення правил школи або умов оферти.</p><p class="p" style="font-size:16px;margin:0 0 12px">6.3. Замовник зобов'язується вказувати вірні дані під час покупки та дотримуватися правил школи.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">7. Відповідальність і форс-мажор</h3><p class="p" style="font-size:16px;margin:0 0 12px">7.1. Сторони звільняються від відповідальності за невиконання зобов'язань за обставин непереборної сили, включно з воєнними діями, перебоями з інтернетом і електропостачанням, збоями платіжних систем і месенджерів.</p><p class="p" style="font-size:16px;margin:0 0 12px">7.2. Виконавець не відповідає за технічні збої на стороні Замовника, платіжних сервісів і Telegram.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">8. Персональні дані</h3><p class="p" style="font-size:16px;margin:0 0 12px">8.1. Замовник погоджується на обробку своїх персональних даних (ім'я, нік у Telegram, контактні дані, дані оплати) для виконання договору. Дані не передаються третім особам, окрім платіжних систем і сервісів, необхідних для роботи сайту. Подробиці в політиці конфіденційності на сайті.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">9. Вирішення спорів</h3><p class="p" style="font-size:16px;margin:0 0 12px">9.1. Спори вирішуються шляхом переговорів, претензії приймаються на Avapkoven@gmail.com. Відповідь на претензію протягом 30 днів. Якщо домовитися не вдалося, спір вирішується в суді за законодавством України.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">10. Строк дії</h3><p class="p" style="font-size:16px;margin:0 0 12px">10.1. Оферта діє з моменту публікації й до її відкликання Виконавцем. Чинна редакція завжди розміщена на сайті.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">11. Дані Виконавця</h3><p class="p" style="font-size:16px;margin:0 0 12px">ФОП Криворот Анна Вікторівна, ІПН 2980021947, email: Avapkoven@gmail.com.</p></div></details></div></div>
+document.documentElement.classList.add('js');
+(function(){
+  // прогресс
+  var bar=document.getElementById('prog');
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?(window.scrollY/h*100):0)+'%';
+    var tt=document.getElementById('totop');if(tt)tt.classList.toggle('show',window.scrollY>400);
+    document.querySelectorAll('.stick').forEach(function(s){s.classList.toggle('show',window.scrollY>700)});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-<div id="privacy-ua" class="ua" style="padding:40px clamp(20px,5vw,64px);border-top:1px solid #2E2433"><div class="in"><details><summary style="cursor:pointer;font-family:'Manrope',sans-serif;font-size:20px;color:#E8C77E">Політика конфіденційності</summary><div style="margin-top:20px;font-family:'Manrope',sans-serif;color:#D8CFD9"><p class="p" style="font-size:15px">Дата публікації: 22.11.2026</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">1. Хто обробляє дані</h3><p class="p" style="font-size:16px;margin:0 0 12px">1.1. Дані обробляє ФОП Криворот Анна Вікторівна, ІПН 2980021947, школа AVKoven, email: Avapkoven@gmail.com, далі Виконавець.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">2. Які дані ми збираємо</h3><p class="p" style="font-size:16px;margin:0 0 12px">2.1. Ім'я, нік у Telegram, адреса електронної пошти, які ви вказуєте під час покупки або в листуванні з Виконавцем.</p><p class="p" style="font-size:16px;margin:0 0 12px">2.2. Дані про оплату: факт оплати, сума, дата. Номер банківської картки Виконавець не отримує і не зберігає, платіж приймає платіжна система WayForPay на своїй захищеній сторінці.</p><p class="p" style="font-size:16px;margin:0 0 12px">2.3. Технічні дані сайту: cookie, адреса пристрою, відомості про браузер, якщо на сайті підключена аналітика.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">3. Для чого ми використовуємо дані</h3><p class="p" style="font-size:16px;margin:0 0 12px">3.1. Щоб прийняти оплату, додати вас до закритого каналу навчання, провести заняття, зв'язатися з вами з питань курсу та підтримки.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.2. Щоб виконувати вимоги закону, зокрема обліку та звітності ФОП.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.3. Щоб покращувати сайт і курс. Розсилки про нові курси та події школи надсилаються лише тим, хто на них погодився, і від них можна відмовитися в будь-який момент.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">4. Кому ми передаємо дані</h3><p class="p" style="font-size:16px;margin:0 0 12px">4.1. Платіжній системі WayForPay для приймання оплати, Telegram і Zoom для проведення навчання, сервісам хостингу й аналітики для роботи сайту. Ці сервіси отримують лише те, що потрібно для їхньої роботи.</p><p class="p" style="font-size:16px;margin:0 0 12px">4.2. Дані не продаються і не передаються іншим третім особам, крім випадків, коли цього вимагає закон.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">5. Скільки зберігаються дані</h3><p class="p" style="font-size:16px;margin:0 0 12px">5.1. Поки діє договір і доступ до навчання, а потім стільки, скільки вимагають закон і облік ФОП, після чого дані видаляються.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">6. Ваші права</h3><p class="p" style="font-size:16px;margin:0 0 12px">6.1. Ви маєте право дізнатися, які ваші дані зберігаються, виправити їх, вимагати видалення, відкликати згоду на обробку та відписатися від розсилок. Для цього напишіть на Avapkoven@gmail.com, відповідь прийде протягом 30 днів. Якщо ви перебуваєте в країнах Європейського Союзу, вам також доступні права за європейським регламентом про захист даних (GDPR).</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">7. Cookie</h3><p class="p" style="font-size:16px;margin:0 0 12px">7.1. Сайт може використовувати cookie, щоб працювати коректно та рахувати відвідуваність. Їх можна вимкнути в налаштуваннях браузера.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">8. Зміни</h3><p class="p" style="font-size:16px;margin:0 0 12px">8.1. Виконавець може оновлювати цю політику. Чинна редакція завжди розміщена на сайті.</p></div></details></div></div>
+  // появление блоков
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
+  },{threshold:.12}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
 
-<div id="privacy-ru" class="ru" style="padding:40px clamp(20px,5vw,64px);border-top:1px solid #2E2433"><div class="in"><details><summary style="cursor:pointer;font-family:'Manrope',sans-serif;font-size:20px;color:#E8C77E">Политика конфиденциальности</summary><div style="margin-top:20px;font-family:'Manrope',sans-serif;color:#D8CFD9"><p class="p" style="font-size:15px">Дата публикации: 22.11.2026</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">1. Кто обрабатывает данные</h3><p class="p" style="font-size:16px;margin:0 0 12px">1.1. Данные обрабатывает ФОП Криворот Анна Викторовна, ИНН 2980021947, школа AVKoven, email: Avapkoven@gmail.com, далее Исполнитель.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">2. Какие данные мы собираем</h3><p class="p" style="font-size:16px;margin:0 0 12px">2.1. Имя, ник в Telegram, адрес электронной почты, которые вы указываете при покупке или в переписке с Исполнителем.</p><p class="p" style="font-size:16px;margin:0 0 12px">2.2. Данные об оплате: факт оплаты, сумма, дата. Номер банковской карты Исполнитель не получает и не хранит, платёж принимает платёжная система WayForPay на своей защищённой странице.</p><p class="p" style="font-size:16px;margin:0 0 12px">2.3. Технические данные сайта: cookie, адрес устройства, сведения о браузере, если на сайте подключена аналитика.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">3. Для чего мы используем данные</h3><p class="p" style="font-size:16px;margin:0 0 12px">3.1. Чтобы принять оплату, добавить вас в закрытый канал обучения, провести занятия, связаться с вами по вопросам курса и поддержки.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.2. Чтобы выполнять требования закона, в том числе учёта и отчётности ФОП.</p><p class="p" style="font-size:16px;margin:0 0 12px">3.3. Чтобы улучшать сайт и курс. Рассылки о новых курсах и событиях школы отправляются только тем, кто на них согласился, и от них можно отказаться в любой момент.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">4. Кому мы передаём данные</h3><p class="p" style="font-size:16px;margin:0 0 12px">4.1. Платёжной системе WayForPay для приёма оплаты, Telegram и Zoom для проведения обучения, сервисам хостинга и аналитики для работы сайта. Эти сервисы получают только то, что нужно для их работы.</p><p class="p" style="font-size:16px;margin:0 0 12px">4.2. Данные не продаются и не передаются другим третьим лицам, кроме случаев, когда этого требует закон.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">5. Сколько хранятся данные</h3><p class="p" style="font-size:16px;margin:0 0 12px">5.1. Пока действует договор и доступ к обучению, а затем столько, сколько требуют закон и учёт ФОП, после чего данные удаляются.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">6. Ваши права</h3><p class="p" style="font-size:16px;margin:0 0 12px">6.1. Вы вправе узнать, какие ваши данные хранятся, исправить их, потребовать удаления, отозвать согласие на обработку и отписаться от рассылок. Для этого напишите на Avapkoven@gmail.com, ответ придёт в течение 30 дней. Если вы находитесь в странах Европейского союза, вам также доступны права по европейскому регламенту о защите данных (GDPR).</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">7. Cookie</h3><p class="p" style="font-size:16px;margin:0 0 12px">7.1. Сайт может использовать cookie, чтобы работать корректно и считать посещаемость. Их можно отключить в настройках браузера.</p><h3 style="font-family:'Manrope',sans-serif;font-size:19px;color:#F0D9A0;margin:26px 0 10px">8. Изменения</h3><p class="p" style="font-size:16px;margin:0 0 12px">8.1. Исполнитель может обновлять эту политику. Действующая редакция всегда размещена на сайте.</p></div></details></div></div>
+  // картинки: если файл лежит в images/, он заменит заглушку
+  document.querySelectorAll('.ph[data-img]').forEach(function(f){
+    var im=new Image();im.alt='';
+    im.onload=function(){f.appendChild(im);f.classList.add('has-img')};
+    im.src=f.getAttribute('data-img');
+  });
 
-<!-- ПОДВАЛ -->
-<div style="padding:40px clamp(20px,5vw,64px);border-top:1px solid #2E2433">
-<div class="in" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:'Manrope',sans-serif;font-size:14px;color:#B9AEBC">
-<span class="ua">AVKoven · школа магії та езотерики · Анна Вікторівна Криворот</span><span class="ru">AVKoven · школа магии и эзотерики · Анна Викторовна Криворот</span>
-<span><a class="lnk" href="#oferta" onclick="document.querySelector('#oferta details').open=true"><span class="ua">Публічна оферта</span><span class="ru">Публичная оферта (на украинском)</span></a> · <a class="lnk ua" href="#privacy-ua" onclick="document.querySelector('#privacy-ua details').open=true">Політика конфіденційності</a><a class="lnk ru" href="#privacy-ru" onclick="document.querySelector('#privacy-ru details').open=true">Политика конфиденциальности</a> · <span class="ua">ФОП Криворот Анна Вікторівна, ЄДРПОУ 2980021947</span><span class="ru">ФОП Криворот Анна Викторовна, ЕГРПОУ 2980021947</span></span>
-<span><a class="lnk" href="https://t.me/avkoven">Telegram-канал</a> · <a class="lnk" href="https://t.me/avsuport">AV Support</a></span>
-</div>
-</div>
-</div>
+  // вкладки Стихий
+  document.querySelectorAll('.etabs-wrap').forEach(function(w){
+    w.querySelectorAll('.etabs button').forEach(function(b){
+      b.addEventListener('click',function(){
+        w.querySelectorAll('.etabs button').forEach(function(x){x.classList.toggle('on',x===b)});
+        w.querySelectorAll('.epanel').forEach(function(p){p.classList.toggle('on',p.dataset.t===b.dataset.t)});
+      });
+    });
+  });
+
+  // фильтр программы
+  document.querySelectorAll('section').forEach(function(sec){
+    var chips=sec.querySelectorAll('.chips button');
+    if(!chips.length) return;
+    chips.forEach(function(b){
+      b.addEventListener('click',function(){
+        chips.forEach(function(x){x.classList.toggle('on',x===b)});
+        sec.querySelectorAll('.week').forEach(function(w){
+          w.classList.toggle('hide',(' '+w.dataset.g+' ').indexOf(' '+b.dataset.f+' ')<0);
+        });
+      });
+    });
+  });
+
+  // закрыть меню по клику вне
+  document.addEventListener('click',function(e){
+    document.querySelectorAll('.mnu[open]').forEach(function(m){if(!m.contains(e.target))m.open=false});
+  });
+})();
+
+// окно с офертой
+function openOferta(){
+  var ru=document.getElementById('l-ru').checked;
+  var src=document.querySelector((ru?'.ru':'.ua')+' .doc-oferta');
+  var m=document.getElementById('omodal');
+  document.getElementById('omodal-title').textContent=ru?'Публичная оферта (на украинском языке)':'Публічна оферта на надання освітніх послуг';
+  document.getElementById('omodal-body').innerHTML='<div class="doc">'+src.innerHTML+'</div>';
+  m.classList.add('open');document.body.style.overflow='hidden';
+}
+function closeOferta(){
+  document.getElementById('omodal').classList.remove('open');document.body.style.overflow='';
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeOferta()});
+
+</script>
 </body>
 </html>
