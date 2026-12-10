@@ -309,6 +309,17 @@ footer a,footer .lnk{color:var(--soft)}
 .apic{width:100%;max-width:360px;margin:0 auto}
 .apic img{display:block;width:100%;height:auto;border-radius:20px}
 
+.mplayer{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.mbtn{display:inline-flex;align-items:center;gap:12px;padding:16px 34px;border:0;border-radius:99px;background:linear-gradient(135deg,#d9aa52,#a87a2c);color:#fff;font:600 17px/1 var(--sans,inherit);cursor:pointer;box-shadow:0 10px 26px rgba(168,122,44,.32);transition:transform .2s}
+.mbtn:hover{transform:translateY(-2px)}
+.mbtn .ic{width:0;height:0;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.mbtn .t-pause{display:none}
+.mplayer.playing .t-play{display:none}.mplayer.playing .t-pause{display:inline}
+.mplayer.playing .ic{width:12px;height:16px;border:0;border-left:4px solid #fff;border-right:4px solid #fff}
+.mbar{flex:1 1 180px;max-width:320px;height:8px;border-radius:99px;background:rgba(0,0,0,.12);cursor:pointer;overflow:hidden}
+.mbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d9aa52,#a87a2c)}
+.mtime{font-size:14px;color:var(--soft,#6b6256);min-width:42px}
+
 </style>
 </head>
 <body>
@@ -389,8 +400,13 @@ footer a,footer .lnk{color:var(--soft)}
   <div class="wrap"><div class="box rv">
     <div class="eyebrow">AVKoven</div>
     <h2>Послухайте про курс</h2>
-    <p class="lead">Мене звати Михаїл, я асистент Анни Вікторівни. Будь ласка, натисніть кнопку «Прослухати»: мені є що вам сказати (російською).</p>
-    <div class="clip"><audio controls preload="none" src="audio/mikhail.mp3"></audio></div>
+    <p class="lead">Вітаю, мене звати Михаїл, я бот, асистент Анни Вікторівни. Будь ласка, натисніть кнопку «Прослухати». Мені є що вам сказати (російською).</p>
+    <div class="mplayer">
+      <button class="mbtn" type="button"><span class="ic"></span><span class="t-play">Прослухати</span><span class="t-pause">Пауза</span></button>
+      <div class="mbar" role="progressbar"><i></i></div>
+      <span class="mtime">0:00</span>
+      <audio preload="metadata" src="audio/mikhail.mp3"></audio>
+    </div>
   </div></div>
 </section>
 
@@ -802,8 +818,13 @@ footer a,footer .lnk{color:var(--soft)}
   <div class="wrap"><div class="box rv">
     <div class="eyebrow">AVKoven</div>
     <h2>Послушайте о курсе</h2>
-    <p class="lead">Меня зовут Михаил, я ассистент Анны Викторовны. Пожалуйста, нажмите на кнопку «Прослушать»: мне есть о чём вам сказать.</p>
-    <div class="clip"><audio controls preload="none" src="audio/mikhail.mp3"></audio></div>
+    <p class="lead">Здравствуйте, меня зовут Михаил, я бот, ассистент Анны Викторовны. Пожалуйста, нажмите на кнопку «Прослушать». Мне есть о чём вам сказать.</p>
+    <div class="mplayer">
+      <button class="mbtn" type="button"><span class="ic"></span><span class="t-play">Прослушать</span><span class="t-pause">Пауза</span></button>
+      <div class="mbar" role="progressbar"><i></i></div>
+      <span class="mtime">0:00</span>
+      <audio preload="metadata" src="audio/mikhail.mp3"></audio>
+    </div>
   </div></div>
 </section>
 
@@ -1170,6 +1191,21 @@ document.documentElement.classList.add('js');
     es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
   },{threshold:.12}):null;
   document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+
+  // плеер Михаила
+  document.querySelectorAll('.mplayer').forEach(function(p){{
+    var a=p.querySelector('audio'),b=p.querySelector('.mbtn'),bar=p.querySelector('.mbar'),fill=bar.firstElementChild,tm=p.querySelector('.mtime');
+    function f(s){{s=Math.floor(s||0);return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2)}}
+    function upd(){{fill.style.width=(a.duration?a.currentTime/a.duration*100:0)+'%';tm.textContent=f(a.currentTime)+(a.duration?' / '+f(a.duration):'')}}
+    b.addEventListener('click',function(){{
+      if(a.paused){{document.querySelectorAll('.mplayer audio').forEach(function(o){{if(o!==a)o.pause()}});a.play()}}else a.pause()
+    }});
+    a.addEventListener('play',function(){{p.classList.add('playing')}});
+    a.addEventListener('pause',function(){{p.classList.remove('playing')}});
+    a.addEventListener('ended',function(){{p.classList.remove('playing')}});
+    a.addEventListener('timeupdate',upd);a.addEventListener('loadedmetadata',upd);
+    bar.addEventListener('click',function(e){{if(a.duration){{var r=bar.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration}}}});
+  }});
 
   // картинки: если файл лежит в images/, он заменит заглушку
   document.querySelectorAll('.ph[data-img]').forEach(function(f){
