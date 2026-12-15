@@ -46,6 +46,10 @@ section,.anchor{scroll-margin-top:72px}
 .topbar{position:sticky;top:0;z-index:100;background:rgba(246,241,231,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .topbar .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:62px;gap:12px}
 .logo{font-family:var(--serif);font-size:26px;font-weight:700;letter-spacing:.05em;text-decoration:none;justify-self:start}
+.tbr{display:flex;align-items:center;gap:14px;justify-self:end}
+.tb-cta{font-size:14px;font-weight:600;color:#fff;background:var(--gold);padding:8px 16px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:.2s}
+.tb-cta:hover{filter:brightness(1.08)}
+.tb-cta .sh{display:none}
 .langs{display:flex;gap:8px;align-items:center;justify-self:end}
 .langs i{color:var(--line);font-style:normal}
 .mnu{position:relative;font-size:16px}
@@ -148,6 +152,7 @@ ul.dots li:hover{padding-left:44px}
 
 /* вкладки Стихий */
 .etabs-wrap{margin:30px 0 8px}
+.etip{font-size:16px;color:var(--soft);margin:0 0 12px}
 .etabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .etabs button{font-family:var(--serif);font-size:25px;font-weight:600;padding:16px 10px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);transition:.2s;border-top:8px solid var(--c)}
 .etabs button[data-t=earth]{--c:var(--earth)}
@@ -256,6 +261,7 @@ footer a,footer .lnk{color:var(--soft)}
 
 @media(max-width:860px){
   .topbar .wrap{grid-template-columns:auto 1fr auto}
+  .tb-cta .l{display:none}.tb-cta .sh{display:inline}.tb-cta{font-size:11px;padding:5px 9px;white-space:normal;text-align:center;line-height:1.15}.langs{gap:4px}.sw{font-size:12px}.tbr{gap:8px}.sw{padding:4px 6px}.mnu summary{font-size:0;gap:0;padding:11px 12px}.logo{font-size:18px!important}.topbar .wrap{gap:8px}
   .mnu{justify-self:center}
   .hero .grid,.two,.path{grid-template-columns:1fr;gap:34px}
   .pushdown{margin-top:0}
@@ -347,7 +353,7 @@ footer a,footer .lnk{color:var(--soft)}
         <a href="#author-ua" onclick="this.closest('details').open=false">Автор</a>
       </nav>
     </details>
-    <div class="langs"><label for="l-ua" class="sw sw-ua">UA</label><i>/</i><label for="l-ru" class="sw sw-ru">RU</label></div>
+    <div class="tbr"><a class="tb-cta" href="https://t.me/avsuport?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E.%20%D0%9C%D0%B5%D0%BD%D1%8F%20%D0%B7%D0%BE%D0%B2%D1%83%D1%82%3A%20" target="_blank" rel="noopener"><span class="l">Записатися на безкоштовну консультацію</span><span class="sh">Безкоштовна консультація</span></a><div class="langs"><label for="l-ua" class="sw sw-ua">UA</label><i>/</i><label for="l-ru" class="sw sw-ru">RU</label></div></div>
   </div>
 </div>
 
@@ -432,6 +438,7 @@ footer a,footer .lnk{color:var(--soft)}
       <p class="lead">Земля, Вогонь, Вода та Повітря відповідають кожна за своє. Код Стихій не гороскоп і не тест на тип особистості: ви проходите кожну Стихію на собі й розкриваєте те, що в вас уже є. Емпедокл назвав Стихії коренями всього сущого, а Карл Юнг описав чотири функції психіки, які співвідносять зі Стихіями. Натисніть на Стихію, щоб побачити, що вона дає.</p>
     </div>
     <div class="etabs-wrap rv">
+      <p class="etip">Натисніть на Стихію, що вас цікавить, і дізнайтеся більше.</p>
       <div class="etabs">
         <button data-t="earth">Земля</button>
         <button data-t="fire">Вогонь</button>
@@ -632,7 +639,7 @@ footer a,footer .lnk{color:var(--soft)}
         <a href="#author-ru" onclick="this.closest('details').open=false">Автор</a>
       </nav>
     </details>
-    <div class="langs"><label for="l-ua" class="sw sw-ua">UA</label><i>/</i><label for="l-ru" class="sw sw-ru">RU</label></div>
+    <div class="tbr"><a class="tb-cta" href="https://t.me/avsuport?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E.%20%D0%9C%D0%B5%D0%BD%D1%8F%20%D0%B7%D0%BE%D0%B2%D1%83%D1%82%3A%20" target="_blank" rel="noopener"><span class="l">Записаться на бесплатную консультацию</span><span class="sh">Бесплатная консультация</span></a><div class="langs"><label for="l-ua" class="sw sw-ua">UA</label><i>/</i><label for="l-ru" class="sw sw-ru">RU</label></div></div>
   </div>
 </div>
 
@@ -717,6 +724,7 @@ footer a,footer .lnk{color:var(--soft)}
       <p class="lead">Земля, Огонь, Вода и Воздух отвечают каждая за своё. Код Стихий не гороскоп и не тест на тип личности: вы проходите каждую Стихию на себе и раскрываете то, что в вас уже есть. Эмпедокл назвал Стихии корнями всего сущего, а Карл Юнг описал четыре функции психики, которые соотносят со Стихиями. Нажмите на Стихию, чтобы увидеть, что она даёт.</p>
     </div>
     <div class="etabs-wrap rv">
+      <p class="etip">Нажмите на Стихию, которая вас интересует, и узнайте больше.</p>
       <div class="etabs">
         <button data-t="earth">Земля</button>
         <button data-t="fire">Огонь</button>
