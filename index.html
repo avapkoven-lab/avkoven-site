@@ -152,6 +152,9 @@ ul.dots li:hover{padding-left:44px}
 
 /* вкладки Стихий */
 .etabs-wrap{margin:30px 0 8px}
+.ereveal{display:none}
+.ereveal.on{display:block}
+.cards.ereveal.on{display:grid}
 .etip{font-size:16px;color:var(--soft);margin:0 0 12px}
 .etabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .etabs button{font-family:var(--serif);font-size:25px;font-weight:600;padding:16px 10px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);transition:.2s;border-top:8px solid var(--c)}
@@ -458,10 +461,10 @@ footer a,footer .lnk{color:var(--soft)}
         <p>Слово та ідеї. Думки, які чують, і мова, за якою йдуть.</p>
       </div>
     </div>
-    <div class="narrow rv" style="margin-top:30px">
+    <div class="narrow rv ereveal" style="margin-top:30px">
       <p>Ви залишаєтеся собою. Просто все, що ви вмієте, починає працювати легше й упевненіше, бо в нього з'являється основа.</p>
     </div>
-    <div class="cards top rv">
+    <div class="cards top rv ereveal">
       <div class="card"><h3>Опора й упевненість</h3><p>Ви стоїте на своєму місці й не шукаєте підтвердження ззовні.</p></div>
       <div class="card"><h3>Гроші та справа</h3><p>Вам легше виходити до людей, говорити про себе й про ціну.</p></div>
       <div class="card"><h3>Люди й стосунки</h3><p>Спілкування дається простіше, і поруч опиняються ті, з ким добре.</p></div>
@@ -744,10 +747,10 @@ footer a,footer .lnk{color:var(--soft)}
         <p>Слово и идеи. Мысли, которые вас слышат, и речь, за которой идут.</p>
       </div>
     </div>
-    <div class="narrow rv" style="margin-top:30px">
+    <div class="narrow rv ereveal" style="margin-top:30px">
       <p>Вы остаётесь собой. Просто всё, что вы умеете, начинает работать легче и увереннее, потому что у него появляется основа.</p>
     </div>
-    <div class="cards top rv">
+    <div class="cards top rv ereveal">
       <div class="card"><h3>Опора и уверенность</h3><p>Вы стоите на своём месте и не ищете подтверждения снаружи.</p></div>
       <div class="card"><h3>Деньги и дело</h3><p>Вам легче выходить к людям, говорить о себе и о цене.</p></div>
       <div class="card"><h3>Люди и отношения</h3><p>Общение даётся проще, и рядом оказываются те, с кем хорошо.</p></div>
@@ -962,6 +965,7 @@ document.documentElement.classList.add('js');
         var open=b.classList.contains('on');
         w.querySelectorAll('.etabs button').forEach(function(x){x.classList.toggle('on',!open&&x===b)});
         w.querySelectorAll('.epanel').forEach(function(p){p.classList.toggle('on',!open&&p.dataset.t===b.dataset.t)});
+        w.parentNode.querySelectorAll('.ereveal').forEach(function(e){e.classList.toggle('on',!open)});
       });
     });
   });
