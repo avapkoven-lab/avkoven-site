@@ -333,6 +333,8 @@ footer a,footer .lnk{color:var(--soft)}
 
 
 .vid video{width:100%;border-radius:16px;margin-top:18px;background:#000;display:block}
+.vid .yt{position:relative;aspect-ratio:16/9;margin-top:18px;border-radius:16px;overflow:hidden;background:#000}
+.vid .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -406,11 +408,11 @@ footer a,footer .lnk{color:var(--soft)}
 </section>
 
 <!-- ВИДЕО -->
-<section class="vid alt" id="video-ua" hidden>
+<section class="vid alt" id="video-ua">
   <div class="wrap narrow rv">
     <div class="eyebrow">Анна Вікторівна</div>
     <h2>Відео про курс</h2>
-    <video controls playsinline preload="none" src="video/anna.mp4"></video>
+    <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/Q388yBtohJA" title="Відео про Код Стихій" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </div>
 </section>
 
@@ -707,11 +709,11 @@ footer a,footer .lnk{color:var(--soft)}
 </section>
 
 <!-- ВИДЕО -->
-<section class="vid alt" id="video-ru" hidden>
+<section class="vid alt" id="video-ru">
   <div class="wrap narrow rv">
     <div class="eyebrow">Анна Викторовна</div>
     <h2>Видео о курсе</h2>
-    <video controls playsinline preload="none" src="video/anna.mp4"></video>
+    <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/Q388yBtohJA" title="Видео о Коде Стихий" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </div>
 </section>
 
